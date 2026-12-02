@@ -40,3 +40,8 @@ export const finished = (number, game) =>
 // Hindsight: the first answer of the day, and the final points out of 10.
 export const hindsightStarted = (number) => send(`Hindsight ${number}: started`);
 export const hindsightFinished = (number, points) => send(`Hindsight ${number}: ${points}/10`);
+
+// Past games calendar replays, counted on their own so they never mix with the daily numbers.
+// game is "GeoClue" or "Hindsight"; number is the replayed day's puzzle number.
+export const archiveStarted = (game, number) => send(`Archive: ${game} ${number} started`);
+export const archiveFinished = (game, number) => send(`Archive: ${game} ${number} finished`);

@@ -15,7 +15,8 @@ const SENT_KEY = "geoclue:v1:hindsight:sent"; // puzzle number of the last resul
 
 let sets, day, picks = [], field = null;
 // The past day being replayed from the Past games calendar (js/archive.js), or null for today.
-// A replay is saved only in the calendar's history: no streak, stats, GoatCounter or "Players who got this right".
+// A replay is saved only in the calendar's history: no streak, stats or "Players who got this right",
+// and its results card leaves out the stats. GoatCounter counts it separately as "Archive: Hindsight N".
 let replay = null;
 
 // ---------- Which day is it? ----------
@@ -193,8 +194,11 @@ function answer(btn) {
   const r = day.rounds[i];
   const right = btn.dataset.first === "true";
   picks = [...picks, right];
-  if (replay) store.saveHindsightHistoryDay(day.key, picks);
-  else {
+  if (replay) {
+    store.saveHindsightHistoryDay(day.key, picks);
+    if (picks.length === 1) track.archiveStarted("Hindsight", day.number);
+    if (picks.length === ROUNDS) track.archiveFinished("Hindsight", day.number);
+  } else {
     store.saveHindsightProgress({ date: day.key, picks });
     if (picks.length === 1) track.hindsightStarted(day.number);
     if (picks.length === ROUNDS) finish();
@@ -311,7 +315,7 @@ function showResult(focus) {
     <div class="emoji-row" aria-label="Your result">${emojiRow()}</div>
     <section class="everyone" id="field"${fieldHTML() ? "" : " hidden"}>${fieldHTML()}</section>
     ${recapHTML()}
-    ${statsHTML()}
+    ${replay ? "" : statsHTML()}
     <div class="btns"><button type="button" id="share-btn">Share</button></div>
     <p class="copied" id="copied" aria-live="polite"></p>
     ${replay
