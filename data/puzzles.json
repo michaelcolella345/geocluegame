@@ -1534,24 +1534,24 @@
     "difficulty": "medium",
     "clues": [
       {
-        "text": "It's home to Aconcagua, the highest mountain outside Asia.",
-        "source": "https://en.wikipedia.org/wiki/Aconcagua"
-      },
-      {
         "text": "Its people eat some of the most beef per person in the world.",
         "source": "https://en.wikipedia.org/wiki/List_of_countries_by_meat_consumption"
       },
       {
-        "text": "Tango was born in the Río de la Plata region, including its capital.",
+        "text": "It's home to Aconcagua, the highest mountain outside Asia.",
+        "source": "https://en.wikipedia.org/wiki/Aconcagua"
+      },
+      {
+        "text": "Most of Iguazú Falls, one of the largest waterfall systems on Earth, is on its side of the border.",
+        "source": "https://en.wikipedia.org/wiki/Iguazu_Falls"
+      },
+      {
+        "text": "Tango was born in the dance halls of its capital, and so was Pope Francis.",
         "source": "https://en.wikipedia.org/wiki/Tango"
       },
       {
-        "text": "It stretches from the subtropics down to Tierra del Fuego, near Antarctica.",
-        "source": "https://en.wikipedia.org/wiki/Tierra_del_Fuego"
-      },
-      {
-        "text": "Its capital is Buenos Aires, and it's Lionel Messi's homeland.",
-        "source": "https://en.wikipedia.org/wiki/Buenos_Aires"
+        "text": "Its name comes from argentum, the Latin word for silver, and it's Lionel Messi's homeland.",
+        "source": "https://en.wikipedia.org/wiki/Name_of_Argentina"
       }
     ],
     "didYouKnow": {

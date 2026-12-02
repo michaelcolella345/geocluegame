@@ -92,9 +92,9 @@ Hindsight matchups run out after **December 11, 2026**, the same day as GeoClue.
 
 ---
 
-# GeoClue fact-check: puzzles 2026-12-04 to 2027-01-30
+# GeoClue fact-check: puzzles 2026-12-03 to 2027-01-30
 
-Fifty-eight puzzles (GeoClue #53 to #110), written in December 2026 with the new clue style: no "it borders..." clue 4 and no "its capital is..." clue 5. Clues 4 and 5 now point straight at the answer but still make you connect the dots (a name's origin, a famous person, a flag, an old name). Fifty are new countries. The other eight (Ethiopia, Oman, Egypt, Turkey, Brazil, Jordan, Switzerland, Bhutan) were scheduled for Dec 4–11 and have been moved and rewritten in the new style. Christmas week (Dec 20–25) has a Christmas clue in every puzzle, and Kiribati is on New Year's Day.
+Fifty-nine puzzles (GeoClue #52 to #110), written in December 2026 with the new clue style: no "it borders..." clue 4 and no "its capital is..." clue 5. Clues 4 and 5 now point straight at the answer but still make you connect the dots (a name's origin, a famous person, a flag, an old name). Fifty are new countries. The other eight (Ethiopia, Oman, Egypt, Turkey, Brazil, Jordan, Switzerland, Bhutan) were scheduled for Dec 4–11 and have been moved and rewritten in the new style. Argentina (Dec 3) kept its date and answer but got new-style clues. Christmas week (Dec 20–25) has a Christmas clue in every puzzle, and Kiribati is on New Year's Day.
 
 The same status words as above apply. Everything not listed is well established. Source links are English Wikipedia article titles; I couldn't open Wikipedia from where I wrote these, so a click-through on a few is worthwhile.
 
