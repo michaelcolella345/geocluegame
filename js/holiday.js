@@ -1,4 +1,4 @@
-// Christmas decorations: a Santa hat on the first letter of the page title, a string of twinkling
+// Christmas decorations: falling snow, a Santa hat on the first letter of the page title, a string of twinkling
 // lights across the top of the page and a strip of tinsel under the header. Purely decorative.
 // Settings: HOLIDAY, HOLIDAY_FROM and HOLIDAY_TO in config.js. ?holiday=1 in the address previews them.
 import { CONFIG } from "./config.js";
@@ -90,6 +90,27 @@ function addTinsel() {
   header.after(tinsel);
 }
 
+// Gentle falling snow over the whole page. It never blocks taps, and it stays still
+// for players who turn off motion (only a few flakes are shown then).
+function addSnow() {
+  if (document.querySelector(".snow")) return;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const snow = document.createElement("div");
+  snow.className = "snow";
+  snow.setAttribute("aria-hidden", "true");
+  const count = still ? 0 : Math.min(40, Math.round(innerWidth / 14));
+  let html = "";
+  for (let i = 0; i < count; i++) {
+    const size = 3 + Math.random() * 5;
+    const dur = 9 + Math.random() * 10;
+    html += `<i style="left:${(Math.random() * 100).toFixed(2)}%;width:${size.toFixed(1)}px;height:${size.toFixed(1)}px;` +
+      `opacity:${(0.45 + Math.random() * 0.45).toFixed(2)};animation-duration:${dur.toFixed(1)}s,${(3 + Math.random() * 3).toFixed(1)}s;` +
+      `animation-delay:-${(Math.random() * dur).toFixed(1)}s,-${(Math.random() * 3).toFixed(1)}s"></i>`;
+  }
+  snow.innerHTML = html;
+  document.body.append(snow);
+}
+
 function start() {
   if (!isHolidayTime()) return;
   const css = document.createElement("link");
@@ -100,6 +121,7 @@ function start() {
   addHat();
   addLights();
   addTinsel();
+  addSnow();
 }
 
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);

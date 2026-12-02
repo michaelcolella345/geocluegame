@@ -46,11 +46,11 @@ export const CONFIG = {
   // "Players who got this right" after each Hindsight matchup. Set to false to hide it.
   HINDSIGHT_STATS: true,
 
-  // Christmas decorations on every page (a Santa hat on the first letter of the title, a string
+  // Christmas decorations on every page (a Santa hat on the first letter of the title, falling snow, a string
   // of lights across the top and tinsel under the header), shown from HOLIDAY_FROM to HOLIDAY_TO
   // (month-day, in each player's own time zone). Add ?holiday=1 to any page address to preview them.
   // Set to false to turn them off.
   HOLIDAY: true,
-  HOLIDAY_FROM: "12-20",
+  HOLIDAY_FROM: "12-03",
   HOLIDAY_TO: "12-25",
 };

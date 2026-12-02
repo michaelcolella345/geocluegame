@@ -48,6 +48,23 @@ html.holiday body { padding-top: 30px; }
 }
 @keyframes shimmer { to { background-position: -200% 0, 0 0; } }
 
+/* ---------- Falling snow ---------- */
+.snow { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 4; }
+.snow i {
+  position: absolute;
+  top: -12px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 3px rgba(120, 150, 170, .55);
+  animation-name: snowfall, sway;
+  animation-timing-function: linear, ease-in-out;
+  animation-iteration-count: infinite, infinite;
+  animation-direction: normal, alternate;
+}
+@keyframes snowfall { to { top: 104vh; } }
+@keyframes sway { from { transform: translateX(-14px); } to { transform: translateX(14px); } }
+
 @media (prefers-reduced-motion: reduce) {
+  .snow { display: none; }
   .xmas-lights .bulb, .tinsel { animation: none; }
 }
