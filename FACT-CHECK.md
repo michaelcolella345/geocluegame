@@ -88,3 +88,32 @@ The matchups are built from the 357 events in `tools/hindsight/events.py`. The g
 - **Close calls:** no matchup is less than 2 years apart, so the order never depends on which month something happened.
 
 Hindsight matchups run out after **December 11, 2026**, the same day as GeoClue. See README.md for how to add more.
+
+---
+
+# GeoClue fact-check: puzzles 2026-12-12 to 2027-01-30
+
+Fifty new puzzles (GeoClue #61 to #110), written in December 2026 with the new clue style: no "it borders..." clue 4 and no "its capital is..." clue 5. Clues 4 and 5 now point straight at the answer but still make you connect the dots (a name's origin, a famous person, a flag, an old name). Every country is new to the game, so none repeats a past answer.
+
+The same status words as above apply. Everything not listed is well established. Source links are English Wikipedia article titles; I couldn't open Wikipedia from where I wrote these, so a click-through on a few is worthwhile.
+
+| Date | Country | Item | Status | Note |
+|---|---|---|---|---|
+| Dec 12 | Sweden | Clue 2: not at war since 1814 | OK | The standard description. Swedish troops have served abroad on UN and NATO-led missions, so the clue says "at war" rather than "fought". |
+| Dec 13 | Nigeria | Clue 2: Yoruba twin rate | Check | Widely reported as one of the highest in the world. Exact rates vary by study. |
+| Dec 20 | Bangladesh | Clue 1: Cox's Bazar about 75 miles | Check | Sources give 120 to 155 km. "About 75 miles" is the low end. |
+| Dec 22 | Hungary | Clue 1: Hévíz is the largest swimmable thermal lake | Check | The usual claim, including from the lake itself. |
+| Dec 23 | Botswana | Clue 2: about 130,000 elephants | Watch | The 2022 survey figure. Still the most of any country. |
+| Dec 23 | Botswana | Clue 3: top diamond producer by value | Watch | It trades first and second place with Russia by year. The clue says "one of". |
+| Dec 30 | Czechia | Clue 2: most beer per person | Watch | True every year for about 30 years. |
+| Jan 2 | United States | Clue 3: 134°F record | Check | The World Meteorological Organization still accepts the 1913 Death Valley reading, but some meteorologists doubt it. |
+| Jan 8 | Suriname | Clue 1: biggest share of land under forest | Check | About 93%. Guyana and Gabon are close behind, so rankings can shift with the data source. |
+| Jan 11 | Uganda | Clue 1: about half of mountain gorillas | Watch | Bwindi holds roughly half the world's population. |
+| Jan 21 | Barbados | Clue 1: Mount Gay, oldest rum brand | Check | Based on a 1703 deed. It's the brand's own claim, widely repeated. |
+| Jan 24 | Bulgaria | Clue 1: share of the world's rose oil | Watch | Bulgaria and Turkey together make most of it. The clue says "a large share". |
+| Jan 28 | Luxembourg | Clue 1: first country with free public transport | OK | Since March 2020. Some cities did it earlier, but it was the first whole country. |
+| Jan 29 | Moldova | Clue 1: largest wine collection | Watch | The Guinness record from 2005. Re-check if reused. |
+
+**Did you know** facts were picked to be solid, not borderline. Nothing there needed a flag.
+
+Hindsight matchups still run out after **December 11, 2026**. These new puzzles cover GeoClue only.
