@@ -2,6 +2,7 @@
 import * as store from "./storage.js";
 import { CONFIG } from "./config.js";
 import "./archive.js";
+import "./holiday.js";
 
 const $ = (id) => document.getElementById(id);
 

@@ -1560,426 +1560,6 @@
     }
   },
   "2026-12-04": {
-    "answer": "Ethiopia",
-    "difficulty": "hard",
-    "clues": [
-      {
-        "text": "Its calendar runs about seven to eight years behind the one most of the world uses.",
-        "source": "https://en.wikipedia.org/wiki/Ethiopian_calendar"
-      },
-      {
-        "text": "Apart from a five-year Italian occupation, it was never colonized.",
-        "source": "https://en.wikipedia.org/wiki/Italian_East_Africa"
-      },
-      {
-        "text": "Coffee is believed to have originated here.",
-        "source": "https://en.wikipedia.org/wiki/History_of_coffee"
-      },
-      {
-        "text": "It's the most populous landlocked country in Africa.",
-        "source": "https://en.wikipedia.org/wiki/Landlocked_country"
-      },
-      {
-        "text": "Its capital is Addis Ababa, in the Horn of Africa.",
-        "source": "https://en.wikipedia.org/wiki/Addis_Ababa"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Its calendar has 13 months: twelve of 30 days and one of five or six days.",
-      "source": "https://en.wikipedia.org/wiki/Ethiopian_calendar"
-    }
-  },
-  "2026-12-05": {
-    "answer": "Oman",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "text": "Frankincense trees in its Dhofar region have been tapped for their resin for thousands of years.",
-        "source": "https://en.wikipedia.org/wiki/Land_of_Frankincense"
-      },
-      {
-        "text": "In the 1800s its sultans also ruled Zanzibar and moved their court there.",
-        "source": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-      },
-      {
-        "text": "Its Musandam exclave juts into the Strait of Hormuz.",
-        "source": "https://en.wikipedia.org/wiki/Musandam_Governorate"
-      },
-      {
-        "text": "It sits on the southeastern corner of the Arabian Peninsula, facing the Arabian Sea.",
-        "source": "https://en.wikipedia.org/wiki/Geography_of_Oman"
-      },
-      {
-        "text": "Its capital is Muscat.",
-        "source": "https://en.wikipedia.org/wiki/Muscat"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Its Sultan Qaboos Grand Mosque holds one of the largest hand-woven carpets in the world.",
-      "source": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque"
-    }
-  },
-  "2026-12-06": {
-    "answer": "Egypt",
-    "difficulty": "easy",
-    "clues": [
-      {
-        "text": "It is the most populous country in the Arab world.",
-        "source": "https://en.wikipedia.org/wiki/Arab_world"
-      },
-      {
-        "text": "Its currency is the pound, divided into 100 piastres.",
-        "source": "https://en.wikipedia.org/wiki/Egyptian_pound"
-      },
-      {
-        "text": "Ships traveling between the Mediterranean and the Red Sea pass through a canal here.",
-        "source": "https://en.wikipedia.org/wiki/Suez_Canal"
-      },
-      {
-        "text": "Nearly all of its people live along one river.",
-        "source": "https://en.wikipedia.org/wiki/Nile"
-      },
-      {
-        "text": "Its capital is Cairo, and it's home to the Great Pyramid of Giza.",
-        "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
-      }
-    ],
-    "didYouKnow": {
-      "text": "About 95% of its people live on roughly 5% of its land, along the Nile and its delta.",
-      "source": "https://en.wikipedia.org/wiki/Demographics_of_Egypt"
-    }
-  },
-  "2026-12-07": {
-    "answer": "Turkey",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "text": "Tulips were cultivated here long before the Netherlands made them famous.",
-        "source": "https://en.wikipedia.org/wiki/Tulip_period"
-      },
-      {
-        "text": "Saint Nicholas, the inspiration for Santa Claus, lived here.",
-        "source": "https://en.wikipedia.org/wiki/Saint_Nicholas"
-      },
-      {
-        "text": "Its largest city sits on two continents.",
-        "source": "https://en.wikipedia.org/wiki/Istanbul"
-      },
-      {
-        "text": "It borders eight countries, including Greece, Iran and Syria.",
-        "source": "https://en.wikipedia.org/wiki/Geography_of_Turkey"
-      },
-      {
-        "text": "Its capital is Ankara, and its largest city is Istanbul.",
-        "source": "https://en.wikipedia.org/wiki/Ankara"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Göbekli Tepe, built here around 9500 BC, is roughly 6,000 years older than Stonehenge.",
-      "source": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
-    }
-  },
-  "2026-12-08": {
-    "answer": "Brazil",
-    "difficulty": "easy",
-    "clues": [
-      {
-        "text": "It has been the world's largest coffee producer for more than 150 years.",
-        "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil"
-      },
-      {
-        "text": "It's the only country in the Americas with Portuguese as its official language.",
-        "source": "https://en.wikipedia.org/wiki/Portuguese_language"
-      },
-      {
-        "text": "Its men's team has won the FIFA World Cup five times, more than any other country.",
-        "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
-      },
-      {
-        "text": "Most of the Amazon rainforest lies within its borders.",
-        "source": "https://en.wikipedia.org/wiki/Amazon_rainforest"
-      },
-      {
-        "text": "Its capital is Brasília, and Rio de Janeiro hosts its famous Carnival.",
-        "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Its capital, Brasília, was built from scratch and inaugurated in 1960.",
-      "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia"
-    }
-  },
-  "2026-12-09": {
-    "answer": "Jordan",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "text": "Its city of Jerash has some of the best-preserved Roman ruins outside Italy.",
-        "source": "https://en.wikipedia.org/wiki/Jerash"
-      },
-      {
-        "text": "Its Wadi Rum desert stood in for Mars in the film The Martian.",
-        "source": "https://en.wikipedia.org/wiki/Wadi_Rum"
-      },
-      {
-        "text": "The Dead Sea, on its western border, is the lowest point on land on Earth.",
-        "source": "https://en.wikipedia.org/wiki/Dead_Sea"
-      },
-      {
-        "text": "Petra, a city carved into rose-red cliffs, is here.",
-        "source": "https://en.wikipedia.org/wiki/Petra"
-      },
-      {
-        "text": "Its capital is Amman, and its only seaport is Aqaba on the Red Sea.",
-        "source": "https://en.wikipedia.org/wiki/Amman"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Petra was carved by the Nabataeans more than 2,000 years ago.",
-      "source": "https://en.wikipedia.org/wiki/Nabataeans"
-    }
-  },
-  "2026-12-10": {
-    "answer": "Switzerland",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "text": "The World Wide Web was invented here in 1989, at the CERN laboratory near Geneva.",
-        "source": "https://en.wikipedia.org/wiki/CERN"
-      },
-      {
-        "text": "It has four national languages: German, French, Italian and Romansh.",
-        "source": "https://en.wikipedia.org/wiki/Languages_of_Switzerland"
-      },
-      {
-        "text": "Its Gotthard Base Tunnel, about 35 miles long, is the world's longest railway tunnel.",
-        "source": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel"
-      },
-      {
-        "text": "The Matterhorn rises on its border with Italy.",
-        "source": "https://en.wikipedia.org/wiki/Matterhorn"
-      },
-      {
-        "text": "Its federal city is Bern, and the Red Cross was founded in its city of Geneva.",
-        "source": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Its constitution names no capital; Bern is officially called the \"federal city.\"",
-      "source": "https://en.wikipedia.org/wiki/Bern"
-    }
-  },
-  "2026-12-11": {
-    "answer": "Bhutan",
-    "difficulty": "hard",
-    "clues": [
-      {
-        "text": "Its national animal is the takin, a shaggy goat-antelope.",
-        "source": "https://en.wikipedia.org/wiki/Takin"
-      },
-      {
-        "text": "It was one of the last countries in the world to allow television, in 1999.",
-        "source": "https://en.wikipedia.org/wiki/Television_in_Bhutan"
-      },
-      {
-        "text": "It measures progress with \"Gross National Happiness.\"",
-        "source": "https://en.wikipedia.org/wiki/Gross_National_Happiness"
-      },
-      {
-        "text": "It's a landlocked Himalayan kingdom wedged between India and China.",
-        "source": "https://en.wikipedia.org/wiki/Geography_of_Bhutan"
-      },
-      {
-        "text": "Its capital is Thimphu, and its flag shows a white dragon.",
-        "source": "https://en.wikipedia.org/wiki/Flag_of_Bhutan"
-      }
-    ],
-    "didYouKnow": {
-      "text": "It is often described as the world's first carbon-negative country, thanks to forests covering most of its land.",
-      "source": "https://en.wikipedia.org/wiki/Environment_of_Bhutan"
-    }
-  },
-  "2026-12-12": {
-    "answer": "Sweden",
-    "difficulty": "easy",
-    "clues": [
-      {
-        "text": "Its \"everyman's right\" lets anyone walk, pick berries and camp for a night on most private land.",
-        "source": "https://en.wikipedia.org/wiki/Freedom_to_roam"
-      },
-      {
-        "text": "It hasn't been at war since 1814.",
-        "source": "https://en.wikipedia.org/wiki/Swedish_neutrality"
-      },
-      {
-        "text": "Its royal warship Vasa sank on its maiden voyage in 1628 and was raised almost intact 333 years later.",
-        "source": "https://en.wikipedia.org/wiki/Vasa_(ship)"
-      },
-      {
-        "text": "Spotify, Minecraft and ABBA all got their start here.",
-        "source": "https://en.wikipedia.org/wiki/Spotify"
-      },
-      {
-        "text": "Its own name for itself, Sverige, means \"the realm of the Svear,\" an ancient people of its east coast.",
-        "source": "https://en.wikipedia.org/wiki/Swedes_(tribe)"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Stockholm is built on 14 islands.",
-      "source": "https://en.wikipedia.org/wiki/Stockholm"
-    }
-  },
-  "2026-12-13": {
-    "answer": "Nigeria",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "text": "The famous Benin Bronzes were made in a kingdom that lay within its present-day borders, not in the country called Benin.",
-        "source": "https://en.wikipedia.org/wiki/Benin_Bronzes"
-      },
-      {
-        "text": "Its Yoruba people have one of the highest rates of twin births in the world.",
-        "source": "https://en.wikipedia.org/wiki/Igbo-Ora"
-      },
-      {
-        "text": "Afrobeat pioneer Fela Kuti and Afrobeats star Burna Boy both come from here.",
-        "source": "https://en.wikipedia.org/wiki/Fela_Kuti"
-      },
-      {
-        "text": "Its film industry, nicknamed \"Nollywood,\" is one of the biggest in the world by number of films.",
-        "source": "https://en.wikipedia.org/wiki/Cinema_of_Nigeria"
-      },
-      {
-        "text": "It's Africa's most populous country, and it's named after the great river whose delta empties into the Atlantic on its coast.",
-        "source": "https://en.wikipedia.org/wiki/Niger_Delta"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Its name was suggested in 1897 by the journalist Flora Shaw.",
-      "source": "https://en.wikipedia.org/wiki/Flora_Shaw,_Lady_Lugard"
-    }
-  },
-  "2026-12-14": {
-    "answer": "Malaysia",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "text": "Rafflesia, the parasitic plant with the world's largest single flowers, grows in its rainforests.",
-        "source": "https://en.wikipedia.org/wiki/Rafflesia"
-      },
-      {
-        "text": "Its king is chosen every five years from among nine hereditary state rulers.",
-        "source": "https://en.wikipedia.org/wiki/Yang_di-Pertuan_Agong"
-      },
-      {
-        "text": "Mount Kinabalu, a UNESCO World Heritage site, rises on its part of the island of Borneo.",
-        "source": "https://en.wikipedia.org/wiki/Mount_Kinabalu"
-      },
-      {
-        "text": "Its Petronas Towers were the tallest buildings in the world from 1998 to 2004.",
-        "source": "https://en.wikipedia.org/wiki/Petronas_Towers"
-      },
-      {
-        "text": "The South China Sea splits it in two: one half sits on a peninsula, the other on Borneo.",
-        "source": "https://en.wikipedia.org/wiki/Geography_of_Malaysia"
-      }
-    ],
-    "didYouKnow": {
-      "text": "The name of its capital, Kuala Lumpur, means \"muddy confluence.\"",
-      "source": "https://en.wikipedia.org/wiki/Kuala_Lumpur"
-    }
-  },
-  "2026-12-15": {
-    "answer": "Belgium",
-    "difficulty": "easy",
-    "clues": [
-      {
-        "text": "The saxophone was invented by one of its people, Adolphe Sax.",
-        "source": "https://en.wikipedia.org/wiki/Adolphe_Sax"
-      },
-      {
-        "text": "It has three official languages: Dutch, French and German.",
-        "source": "https://en.wikipedia.org/wiki/Languages_of_Belgium"
-      },
-      {
-        "text": "Tintin and the Smurfs were both created by its comic artists.",
-        "source": "https://en.wikipedia.org/wiki/Belgian_comics"
-      },
-      {
-        "text": "Its capital is home to the headquarters of both the European Union and NATO.",
-        "source": "https://en.wikipedia.org/wiki/Brussels"
-      },
-      {
-        "text": "Its little bronze statue of a boy peeing, Manneken Pis, has a wardrobe of more than 1,000 costumes.",
-        "source": "https://en.wikipedia.org/wiki/Manneken_Pis"
-      }
-    ],
-    "didYouKnow": {
-      "text": "The Atomium, built for the 1958 World's Fair, is shaped like an iron crystal magnified 165 billion times.",
-      "source": "https://en.wikipedia.org/wiki/Atomium"
-    }
-  },
-  "2026-12-16": {
-    "answer": "Guatemala",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "text": "Its Lake Atitlán is ringed by three volcanoes.",
-        "source": "https://en.wikipedia.org/wiki/Lake_Atitl%C3%A1n"
-      },
-      {
-        "text": "A Maya city in its jungle played the rebel base on Yavin 4 in the original 1977 Star Wars.",
-        "source": "https://en.wikipedia.org/wiki/Tikal"
-      },
-      {
-        "text": "More than 20 Mayan languages are spoken here.",
-        "source": "https://en.wikipedia.org/wiki/Languages_of_Guatemala"
-      },
-      {
-        "text": "Its national bird and its currency share a name: the quetzal.",
-        "source": "https://en.wikipedia.org/wiki/Guatemalan_quetzal"
-      },
-      {
-        "text": "It's the most populous country in Central America.",
-        "source": "https://en.wikipedia.org/wiki/Central_America"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Antigua, its old colonial capital, was largely abandoned after earthquakes in 1773.",
-      "source": "https://en.wikipedia.org/wiki/Antigua_Guatemala"
-    }
-  },
-  "2026-12-17": {
-    "answer": "Georgia",
-    "difficulty": "medium",
-    "clues": [
-      {
-        "text": "Archaeologists found traces of 8,000-year-old winemaking here, among the oldest anywhere.",
-        "source": "https://en.wikipedia.org/wiki/Georgian_wine"
-      },
-      {
-        "text": "It writes its language in its own curly alphabet, used by no other national language.",
-        "source": "https://en.wikipedia.org/wiki/Georgian_scripts"
-      },
-      {
-        "text": "Its mountain villages of Ushguli, guarded by medieval stone towers, are among the highest permanently inhabited places in Europe.",
-        "source": "https://en.wikipedia.org/wiki/Ushguli"
-      },
-      {
-        "text": "Its boat-shaped cheese bread, khachapuri, is a national dish.",
-        "source": "https://en.wikipedia.org/wiki/Khachapuri"
-      },
-      {
-        "text": "It shares its English name with a U.S. state, though the two names have different origins.",
-        "source": "https://en.wikipedia.org/wiki/Georgia_(country)"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Tbilisi's name comes from an old word for \"warm,\" after its sulfur hot springs.",
-      "source": "https://en.wikipedia.org/wiki/Tbilisi"
-    }
-  },
-  "2026-12-18": {
     "answer": "Eswatini",
     "difficulty": "hard",
     "clues": [
@@ -2009,37 +1589,277 @@
       "source": "https://en.wikipedia.org/wiki/Ndlovukati"
     }
   },
-  "2026-12-19": {
-    "answer": "United Kingdom",
+  "2026-12-05": {
+    "answer": "Brazil",
     "difficulty": "easy",
     "clues": [
       {
-        "text": "It has no single written constitution.",
-        "source": "https://en.wikipedia.org/wiki/Constitution_of_the_United_Kingdom"
+        "text": "It has been the world's largest coffee producer for more than 150 years.",
+        "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil"
       },
       {
-        "text": "One of its nations has the unicorn as its national animal.",
-        "source": "https://en.wikipedia.org/wiki/Unicorn"
+        "text": "It has more known plant species than any other country.",
+        "source": "https://en.wikipedia.org/wiki/Flora_of_Brazil"
       },
       {
-        "text": "It sends four separate national teams to football's World Cup qualifiers.",
-        "source": "https://en.wikipedia.org/wiki/Home_Nations"
+        "text": "Most of the Amazon rainforest lies within its borders.",
+        "source": "https://en.wikipedia.org/wiki/Amazon_rainforest"
       },
       {
-        "text": "The prime meridian, longitude 0°, runs through its Greenwich observatory.",
-        "source": "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich)"
+        "text": "It's the only country in the Americas with Portuguese as its official language.",
+        "source": "https://en.wikipedia.org/wiki/Portuguese_language"
       },
       {
-        "text": "The Beatles, Harry Potter and James Bond all come from here.",
-        "source": "https://en.wikipedia.org/wiki/The_Beatles"
+        "text": "Its men's team has won a record five World Cups, and Rio's Carnival is the biggest in the world.",
+        "source": "https://en.wikipedia.org/wiki/Rio_Carnival"
       }
     ],
     "didYouKnow": {
-      "text": "The London Underground, opened in 1863, is the world's oldest underground railway.",
-      "source": "https://en.wikipedia.org/wiki/London_Underground"
+      "text": "Its capital, Brasília, was built from scratch and inaugurated in 1960.",
+      "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia"
     }
   },
-  "2026-12-20": {
+  "2026-12-06": {
+    "answer": "Nigeria",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "The famous Benin Bronzes were made in a kingdom that lay within its present-day borders, not in the country called Benin.",
+        "source": "https://en.wikipedia.org/wiki/Benin_Bronzes"
+      },
+      {
+        "text": "Its Yoruba people have one of the highest rates of twin births in the world.",
+        "source": "https://en.wikipedia.org/wiki/Igbo-Ora"
+      },
+      {
+        "text": "Afrobeat pioneer Fela Kuti and Afrobeats star Burna Boy both come from here.",
+        "source": "https://en.wikipedia.org/wiki/Fela_Kuti"
+      },
+      {
+        "text": "Its film industry, nicknamed \"Nollywood,\" is one of the biggest in the world by number of films.",
+        "source": "https://en.wikipedia.org/wiki/Cinema_of_Nigeria"
+      },
+      {
+        "text": "It's Africa's most populous country, and it's named after the great river whose delta empties into the Atlantic on its coast.",
+        "source": "https://en.wikipedia.org/wiki/Niger_Delta"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Its name was suggested in 1897 by the journalist Flora Shaw.",
+      "source": "https://en.wikipedia.org/wiki/Flora_Shaw,_Lady_Lugard"
+    }
+  },
+  "2026-12-07": {
+    "answer": "Malaysia",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "Rafflesia, the parasitic plant with the world's largest single flowers, grows in its rainforests.",
+        "source": "https://en.wikipedia.org/wiki/Rafflesia"
+      },
+      {
+        "text": "Its king is chosen every five years from among nine hereditary state rulers.",
+        "source": "https://en.wikipedia.org/wiki/Yang_di-Pertuan_Agong"
+      },
+      {
+        "text": "Mount Kinabalu, a UNESCO World Heritage site, rises on its part of the island of Borneo.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Kinabalu"
+      },
+      {
+        "text": "Its Petronas Towers were the tallest buildings in the world from 1998 to 2004.",
+        "source": "https://en.wikipedia.org/wiki/Petronas_Towers"
+      },
+      {
+        "text": "The South China Sea splits it in two: one half sits on a peninsula, the other on Borneo.",
+        "source": "https://en.wikipedia.org/wiki/Geography_of_Malaysia"
+      }
+    ],
+    "didYouKnow": {
+      "text": "The name of its capital, Kuala Lumpur, means \"muddy confluence.\"",
+      "source": "https://en.wikipedia.org/wiki/Kuala_Lumpur"
+    }
+  },
+  "2026-12-08": {
+    "answer": "Belgium",
+    "difficulty": "easy",
+    "clues": [
+      {
+        "text": "The saxophone was invented by one of its people, Adolphe Sax.",
+        "source": "https://en.wikipedia.org/wiki/Adolphe_Sax"
+      },
+      {
+        "text": "It has three official languages: Dutch, French and German.",
+        "source": "https://en.wikipedia.org/wiki/Languages_of_Belgium"
+      },
+      {
+        "text": "Tintin and the Smurfs were both created by its comic artists.",
+        "source": "https://en.wikipedia.org/wiki/Belgian_comics"
+      },
+      {
+        "text": "Its capital is home to the headquarters of both the European Union and NATO.",
+        "source": "https://en.wikipedia.org/wiki/Brussels"
+      },
+      {
+        "text": "Its little bronze statue of a boy peeing, Manneken Pis, has a wardrobe of more than 1,000 costumes.",
+        "source": "https://en.wikipedia.org/wiki/Manneken_Pis"
+      }
+    ],
+    "didYouKnow": {
+      "text": "The Atomium, built for the 1958 World's Fair, is shaped like an iron crystal magnified 165 billion times.",
+      "source": "https://en.wikipedia.org/wiki/Atomium"
+    }
+  },
+  "2026-12-09": {
+    "answer": "Jordan",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "Its city of Jerash has some of the best-preserved Roman ruins outside Italy.",
+        "source": "https://en.wikipedia.org/wiki/Jerash"
+      },
+      {
+        "text": "Its Wadi Rum desert stood in for Mars in the film The Martian.",
+        "source": "https://en.wikipedia.org/wiki/Wadi_Rum"
+      },
+      {
+        "text": "The Dead Sea, the lowest point on land on Earth, lies along its western edge.",
+        "source": "https://en.wikipedia.org/wiki/Dead_Sea"
+      },
+      {
+        "text": "Indiana Jones and the Last Crusade filmed its finale at a temple carved into a rose-red cliff here.",
+        "source": "https://en.wikipedia.org/wiki/Al-Khazneh"
+      },
+      {
+        "text": "Its ancient city of Petra is one of the New Seven Wonders of the World.",
+        "source": "https://en.wikipedia.org/wiki/Petra"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Petra was carved by the Nabataeans more than 2,000 years ago.",
+      "source": "https://en.wikipedia.org/wiki/Petra"
+    }
+  },
+  "2026-12-10": {
+    "answer": "Guatemala",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "Its Lake Atitlán is ringed by three volcanoes.",
+        "source": "https://en.wikipedia.org/wiki/Lake_Atitl%C3%A1n"
+      },
+      {
+        "text": "A Maya city in its jungle played the rebel base on Yavin 4 in the original 1977 Star Wars.",
+        "source": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      {
+        "text": "More than 20 Mayan languages are spoken here.",
+        "source": "https://en.wikipedia.org/wiki/Languages_of_Guatemala"
+      },
+      {
+        "text": "Its national bird and its currency share a name: the quetzal.",
+        "source": "https://en.wikipedia.org/wiki/Guatemalan_quetzal"
+      },
+      {
+        "text": "It's the most populous country in Central America.",
+        "source": "https://en.wikipedia.org/wiki/Central_America"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Antigua, its old colonial capital, was largely abandoned after earthquakes in 1773.",
+      "source": "https://en.wikipedia.org/wiki/Antigua_Guatemala"
+    }
+  },
+  "2026-12-11": {
+    "answer": "Kyrgyzstan",
+    "difficulty": "hard",
+    "clues": [
+      {
+        "text": "Its national epic, Manas, is one of the longest epic poems in the world.",
+        "source": "https://en.wikipedia.org/wiki/Epic_of_Manas"
+      },
+      {
+        "text": "Its Issyk-Kul is one of the world's largest mountain lakes, and it never freezes.",
+        "source": "https://en.wikipedia.org/wiki/Issyk-Kul"
+      },
+      {
+        "text": "About 90% of it is mountains, mostly the Tian Shan.",
+        "source": "https://en.wikipedia.org/wiki/Tian_Shan"
+      },
+      {
+        "text": "Its flag shows the top of a yurt inside a red-and-gold sun.",
+        "source": "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan"
+      },
+      {
+        "text": "It's a former Soviet \"-stan\" that founded the World Nomad Games in 2014.",
+        "source": "https://en.wikipedia.org/wiki/World_Nomad_Games"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Its national sport, kok-boru, is like polo played with a goat carcass instead of a ball.",
+      "source": "https://en.wikipedia.org/wiki/Buzkashi"
+    }
+  },
+  "2026-12-12": {
+    "answer": "Egypt",
+    "difficulty": "easy",
+    "clues": [
+      {
+        "text": "Its currency is the pound, divided into 100 piastres.",
+        "source": "https://en.wikipedia.org/wiki/Egyptian_pound"
+      },
+      {
+        "text": "It is the most populous country in the Arab world.",
+        "source": "https://en.wikipedia.org/wiki/Arab_world"
+      },
+      {
+        "text": "Ships traveling between the Mediterranean and the Red Sea pass through a canal here.",
+        "source": "https://en.wikipedia.org/wiki/Suez_Canal"
+      },
+      {
+        "text": "Cleopatra was the last active ruler of its ancient kingdom before Rome took over.",
+        "source": "https://en.wikipedia.org/wiki/Cleopatra"
+      },
+      {
+        "text": "Its Great Pyramid is the only one of the Seven Wonders of the Ancient World still standing.",
+        "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+      }
+    ],
+    "didYouKnow": {
+      "text": "About 95% of its people live on roughly 5% of its land, along the Nile and its delta.",
+      "source": "https://en.wikipedia.org/wiki/Nile"
+    }
+  },
+  "2026-12-13": {
+    "answer": "Sweden",
+    "difficulty": "easy",
+    "clues": [
+      {
+        "text": "Its \"everyman's right\" lets anyone walk, pick berries and camp for a night on most private land.",
+        "source": "https://en.wikipedia.org/wiki/Freedom_to_roam"
+      },
+      {
+        "text": "On December 13 it celebrates Saint Lucia's Day with candlelit processions led by a girl wearing a crown of candles.",
+        "source": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day"
+      },
+      {
+        "text": "Its royal warship Vasa sank on its maiden voyage in 1628 and was raised almost intact 333 years later.",
+        "source": "https://en.wikipedia.org/wiki/Vasa_(ship)"
+      },
+      {
+        "text": "Spotify, Minecraft and ABBA all got their start here.",
+        "source": "https://en.wikipedia.org/wiki/Spotify"
+      },
+      {
+        "text": "Its own name for itself, Sverige, means \"the realm of the Svear,\" an ancient people of its east coast.",
+        "source": "https://en.wikipedia.org/wiki/Swedes_(tribe)"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Stockholm is built on 14 islands.",
+      "source": "https://en.wikipedia.org/wiki/Stockholm"
+    }
+  },
+  "2026-12-14": {
     "answer": "Bangladesh",
     "difficulty": "medium",
     "clues": [
@@ -2069,7 +1889,7 @@
       "source": "https://en.wikipedia.org/wiki/Demographics_of_Bangladesh"
     }
   },
-  "2026-12-21": {
+  "2026-12-15": {
     "answer": "Trinidad and Tobago",
     "difficulty": "medium",
     "clues": [
@@ -2099,7 +1919,7 @@
       "source": "https://en.wikipedia.org/wiki/Scarlet_ibis"
     }
   },
-  "2026-12-22": {
+  "2026-12-16": {
     "answer": "Hungary",
     "difficulty": "medium",
     "clues": [
@@ -2129,7 +1949,7 @@
       "source": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building"
     }
   },
-  "2026-12-23": {
+  "2026-12-17": {
     "answer": "Botswana",
     "difficulty": "medium",
     "clues": [
@@ -2157,6 +1977,186 @@
     "didYouKnow": {
       "text": "Its currency, the pula, means \"rain\" in Setswana.",
       "source": "https://en.wikipedia.org/wiki/Botswana_pula"
+    }
+  },
+  "2026-12-18": {
+    "answer": "Bhutan",
+    "difficulty": "hard",
+    "clues": [
+      {
+        "text": "Its national animal is the takin, a shaggy goat-antelope.",
+        "source": "https://en.wikipedia.org/wiki/Takin"
+      },
+      {
+        "text": "It was one of the last countries in the world to allow television, in 1999.",
+        "source": "https://en.wikipedia.org/wiki/Television_in_Bhutan"
+      },
+      {
+        "text": "It measures progress with \"Gross National Happiness.\"",
+        "source": "https://en.wikipedia.org/wiki/Gross_National_Happiness"
+      },
+      {
+        "text": "A white dragon stretches across its yellow-and-orange flag.",
+        "source": "https://en.wikipedia.org/wiki/Flag_of_Bhutan"
+      },
+      {
+        "text": "Its people call this Himalayan kingdom Druk Yul, \"Land of the Thunder Dragon.\"",
+        "source": "https://en.wikipedia.org/wiki/Names_of_Bhutan"
+      }
+    ],
+    "didYouKnow": {
+      "text": "It is often described as the world's first carbon-negative country, thanks to forests covering most of its land.",
+      "source": "https://en.wikipedia.org/wiki/Environment_of_Bhutan"
+    }
+  },
+  "2026-12-19": {
+    "answer": "Georgia",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "Archaeologists found traces of 8,000-year-old winemaking here, among the oldest anywhere.",
+        "source": "https://en.wikipedia.org/wiki/Georgian_wine"
+      },
+      {
+        "text": "It writes its language in its own curly alphabet, used by no other national language.",
+        "source": "https://en.wikipedia.org/wiki/Georgian_scripts"
+      },
+      {
+        "text": "Its mountain villages of Ushguli, guarded by medieval stone towers, are among the highest permanently inhabited places in Europe.",
+        "source": "https://en.wikipedia.org/wiki/Ushguli"
+      },
+      {
+        "text": "Its boat-shaped cheese bread, khachapuri, is a national dish.",
+        "source": "https://en.wikipedia.org/wiki/Khachapuri"
+      },
+      {
+        "text": "It shares its English name with a U.S. state, though the two names have different origins.",
+        "source": "https://en.wikipedia.org/wiki/Georgia_(country)"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Tbilisi's name comes from an old word for \"warm,\" after its sulfur hot springs.",
+      "source": "https://en.wikipedia.org/wiki/Tbilisi"
+    }
+  },
+  "2026-12-20": {
+    "answer": "Austria",
+    "difficulty": "easy",
+    "clues": [
+      {
+        "text": "It has the world's oldest zoo still in operation, opened in 1752.",
+        "source": "https://en.wikipedia.org/wiki/Tiergarten_Sch%C3%B6nbrunn"
+      },
+      {
+        "text": "\"Silent Night\" was first performed here, on Christmas Eve 1818.",
+        "source": "https://en.wikipedia.org/wiki/Silent_Night"
+      },
+      {
+        "text": "The energy drink Red Bull was founded here.",
+        "source": "https://en.wikipedia.org/wiki/Red_Bull_GmbH"
+      },
+      {
+        "text": "The Sound of Music was set and filmed in its city of Salzburg.",
+        "source": "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)"
+      },
+      {
+        "text": "Mozart and Arnold Schwarzenegger were both born here.",
+        "source": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Schönbrunn Palace has 1,441 rooms.",
+      "source": "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace"
+    }
+  },
+  "2026-12-21": {
+    "answer": "United Kingdom",
+    "difficulty": "easy",
+    "clues": [
+      {
+        "text": "It has no single written constitution.",
+        "source": "https://en.wikipedia.org/wiki/Constitution_of_the_United_Kingdom"
+      },
+      {
+        "text": "One of its nations has the unicorn as its national animal.",
+        "source": "https://en.wikipedia.org/wiki/Unicorn"
+      },
+      {
+        "text": "The first commercial Christmas card was sent here, in 1843.",
+        "source": "https://en.wikipedia.org/wiki/Christmas_card"
+      },
+      {
+        "text": "The prime meridian, longitude 0°, runs through its Greenwich observatory.",
+        "source": "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich)"
+      },
+      {
+        "text": "The Beatles, Harry Potter and James Bond all come from here.",
+        "source": "https://en.wikipedia.org/wiki/The_Beatles"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Christmas crackers were invented here by a London sweet maker, Tom Smith, in the 1840s.",
+      "source": "https://en.wikipedia.org/wiki/Christmas_cracker"
+    }
+  },
+  "2026-12-22": {
+    "answer": "Czechia",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "The word \"robot\" was first used in a 1920 play by one of its writers, Karel Čapek.",
+        "source": "https://en.wikipedia.org/wiki/R.U.R."
+      },
+      {
+        "text": "\"Good King Wenceslas\" of the Christmas carol was a real duke who ruled here over 1,000 years ago.",
+        "source": "https://en.wikipedia.org/wiki/Wenceslaus_I,_Duke_of_Bohemia"
+      },
+      {
+        "text": "Many families here keep a live carp in the bathtub until Christmas Eve dinner.",
+        "source": "https://en.wikipedia.org/wiki/Christmas_in_the_Czech_Republic"
+      },
+      {
+        "text": "Pilsner beer was first brewed in its city of Plzeň in 1842.",
+        "source": "https://en.wikipedia.org/wiki/Pilsner"
+      },
+      {
+        "text": "It's the larger of the two countries made when a nation split peacefully on January 1, 1993.",
+        "source": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Its short English name was officially registered with the UN in 2016.",
+      "source": "https://en.wikipedia.org/wiki/Name_of_the_Czech_Republic"
+    }
+  },
+  "2026-12-23": {
+    "answer": "Denmark",
+    "difficulty": "easy",
+    "clues": [
+      {
+        "text": "It has the world's oldest amusement park still running, Bakken, opened in 1583.",
+        "source": "https://en.wikipedia.org/wiki/Dyrehavsbakken"
+      },
+      {
+        "text": "Christmas seals, the charity stickers put on holiday mail, were dreamed up by one of its postal clerks in 1904.",
+        "source": "https://en.wikipedia.org/wiki/Christmas_seal"
+      },
+      {
+        "text": "Its word \"hygge,\" a cozy kind of contentment, became a lifestyle trend worldwide.",
+        "source": "https://en.wikipedia.org/wiki/Hygge"
+      },
+      {
+        "text": "LEGO was founded here in 1932.",
+        "source": "https://en.wikipedia.org/wiki/The_Lego_Group"
+      },
+      {
+        "text": "Hans Christian Andersen wrote The Little Mermaid here, and a statue of her sits in its capital's harbor.",
+        "source": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)"
+      }
+    ],
+    "didYouKnow": {
+      "text": "The Little Mermaid statue is only about 4 feet tall.",
+      "source": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)"
     }
   },
   "2026-12-24": {
@@ -2190,93 +2190,93 @@
     }
   },
   "2026-12-25": {
-    "answer": "Kyrgyzstan",
+    "answer": "Ethiopia",
     "difficulty": "hard",
     "clues": [
       {
-        "text": "Its national epic, Manas, is one of the longest epic poems in the world.",
-        "source": "https://en.wikipedia.org/wiki/Epic_of_Manas"
+        "text": "Its calendar runs about seven to eight years behind the one most of the world uses.",
+        "source": "https://en.wikipedia.org/wiki/Ethiopian_calendar"
       },
       {
-        "text": "Its Issyk-Kul is one of the world's largest mountain lakes, and it never freezes.",
-        "source": "https://en.wikipedia.org/wiki/Issyk-Kul"
+        "text": "Christmas here, called Genna, is celebrated on January 7.",
+        "source": "https://en.wikipedia.org/wiki/Christmas_in_Ethiopia"
       },
       {
-        "text": "About 90% of it is mountains, mostly the Tian Shan.",
-        "source": "https://en.wikipedia.org/wiki/Tian_Shan"
+        "text": "Apart from a five-year Italian occupation, it was never colonized.",
+        "source": "https://en.wikipedia.org/wiki/Italian_East_Africa"
       },
       {
-        "text": "Its flag shows the top of a yurt inside a red-and-gold sun.",
-        "source": "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan"
+        "text": "Lucy, the famous 3.2-million-year-old human ancestor, was found here in 1974.",
+        "source": "https://en.wikipedia.org/wiki/Lucy_(Australopithecus)"
       },
       {
-        "text": "It's a former Soviet \"-stan\" that founded the World Nomad Games in 2014.",
-        "source": "https://en.wikipedia.org/wiki/World_Nomad_Games"
+        "text": "It's Africa's most populous landlocked country, and coffee is believed to have originated here.",
+        "source": "https://en.wikipedia.org/wiki/History_of_coffee"
       }
     ],
     "didYouKnow": {
-      "text": "Its national sport, kok-boru, is like polo played with a goat carcass instead of a ball.",
-      "source": "https://en.wikipedia.org/wiki/Buzkashi"
+      "text": "Its calendar has 13 months: twelve of 30 days and one of five or six days.",
+      "source": "https://en.wikipedia.org/wiki/Ethiopian_calendar"
     }
   },
   "2026-12-26": {
-    "answer": "Algeria",
-    "difficulty": "medium",
+    "answer": "Singapore",
+    "difficulty": "easy",
     "clues": [
       {
-        "text": "The writer Albert Camus was born here.",
-        "source": "https://en.wikipedia.org/wiki/Albert_Camus"
+        "text": "Its airport has the world's tallest indoor waterfall, about 130 feet high.",
+        "source": "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
       },
       {
-        "text": "Its Tassili n'Ajjer plateau holds thousands of prehistoric rock paintings.",
-        "source": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer"
+        "text": "Selling chewing gum has been banned here since 1992.",
+        "source": "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore"
       },
       {
-        "text": "The Sahara covers more than 80% of its land.",
-        "source": "https://en.wikipedia.org/wiki/Geography_of_Algeria"
+        "text": "It held Formula One's first-ever night race, in 2008.",
+        "source": "https://en.wikipedia.org/wiki/Singapore_Grand_Prix"
       },
       {
-        "text": "Zinedine Zidane's parents emigrated to France from its Kabylie region.",
-        "source": "https://en.wikipedia.org/wiki/Zinedine_Zidane"
+        "text": "Crazy Rich Asians was set and mostly filmed here.",
+        "source": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians_(film)"
       },
       {
-        "text": "It's the largest country in Africa by area.",
-        "source": "https://en.wikipedia.org/wiki/List_of_African_countries_by_area"
+        "text": "Its name comes from Sanskrit words meaning \"Lion City.\"",
+        "source": "https://en.wikipedia.org/wiki/Name_of_Singapore"
       }
     ],
     "didYouKnow": {
-      "text": "It became Africa's largest country in 2011, when South Sudan split from Sudan.",
-      "source": "https://en.wikipedia.org/wiki/Sudan"
+      "text": "It has four official languages: English, Malay, Mandarin and Tamil.",
+      "source": "https://en.wikipedia.org/wiki/Languages_of_Singapore"
     }
   },
   "2026-12-27": {
-    "answer": "Lebanon",
+    "answer": "Turkey",
     "difficulty": "medium",
     "clues": [
       {
-        "text": "Its port of Byblos is one of the oldest continuously inhabited cities in the world.",
-        "source": "https://en.wikipedia.org/wiki/Byblos"
+        "text": "Tulips were cultivated here long before the Netherlands made them famous.",
+        "source": "https://en.wikipedia.org/wiki/Tulip_period"
       },
       {
-        "text": "The Phoenicians, who spread an early alphabet across the Mediterranean, came from its coast.",
-        "source": "https://en.wikipedia.org/wiki/Phoenicia"
+        "text": "Göbekli Tepe, built here around 9500 BC, is about 6,000 years older than Stonehenge.",
+        "source": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
       },
       {
-        "text": "Its Roman temples at Baalbek are among the largest Roman ruins anywhere.",
-        "source": "https://en.wikipedia.org/wiki/Baalbek"
+        "text": "Saint Nicholas, the bishop who inspired Santa Claus, lived and died here.",
+        "source": "https://en.wikipedia.org/wiki/Saint_Nicholas"
       },
       {
-        "text": "Keanu Reeves was born in its capital.",
-        "source": "https://en.wikipedia.org/wiki/Keanu_Reeves"
+        "text": "Its largest city sits on two continents.",
+        "source": "https://en.wikipedia.org/wiki/Istanbul"
       },
       {
-        "text": "A green cedar tree sits in the middle of its flag.",
-        "source": "https://en.wikipedia.org/wiki/Flag_of_Lebanon"
+        "text": "The ruins of ancient Troy are here, and its red flag shows a white crescent and star.",
+        "source": "https://en.wikipedia.org/wiki/Troy"
       }
     ],
     "didYouKnow": {
-      "text": "Its name comes from an ancient word for \"white,\" after the snow on its mountains.",
-      "source": "https://en.wikipedia.org/wiki/Mount_Lebanon"
+      "text": "Its Cappadocia region has whole underground cities carved deep into soft rock.",
+      "source": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
     }
   },
   "2026-12-28": {
@@ -2310,63 +2310,63 @@
     }
   },
   "2026-12-29": {
-    "answer": "Singapore",
-    "difficulty": "easy",
-    "clues": [
-      {
-        "text": "Its airport has the world's tallest indoor waterfall, about 130 feet high.",
-        "source": "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
-      },
-      {
-        "text": "Selling chewing gum has been banned here since 1992.",
-        "source": "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore"
-      },
-      {
-        "text": "It held Formula One's first-ever night race, in 2008.",
-        "source": "https://en.wikipedia.org/wiki/Singapore_Grand_Prix"
-      },
-      {
-        "text": "Crazy Rich Asians was set and mostly filmed here.",
-        "source": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians_(film)"
-      },
-      {
-        "text": "Its name comes from Sanskrit words meaning \"Lion City.\"",
-        "source": "https://en.wikipedia.org/wiki/Name_of_Singapore"
-      }
-    ],
-    "didYouKnow": {
-      "text": "It has four official languages: English, Malay, Mandarin and Tamil.",
-      "source": "https://en.wikipedia.org/wiki/Languages_of_Singapore"
-    }
-  },
-  "2026-12-30": {
-    "answer": "Czechia",
+    "answer": "Cambodia",
     "difficulty": "medium",
     "clues": [
       {
-        "text": "The word \"robot\" was first used in a 1920 play by one of its writers, Karel Čapek.",
-        "source": "https://en.wikipedia.org/wiki/R.U.R."
+        "text": "Its Tonlé Sap River reverses direction every year in the rainy season.",
+        "source": "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap"
       },
       {
-        "text": "Its people drink more beer per person than any other country's.",
-        "source": "https://en.wikipedia.org/wiki/List_of_countries_by_beer_consumption_per_capita"
+        "text": "Its currency is the riel, though U.S. dollars are used almost everywhere.",
+        "source": "https://en.wikipedia.org/wiki/Cambodian_riel"
       },
       {
-        "text": "Its capital's astronomical clock, from 1410, is the oldest one still working.",
-        "source": "https://en.wikipedia.org/wiki/Prague_astronomical_clock"
+        "text": "Tomb Raider (2001) filmed scenes at its tree-strangled temple of Ta Prohm.",
+        "source": "https://en.wikipedia.org/wiki/Ta_Prohm"
       },
       {
-        "text": "Pilsner beer was first brewed in its city of Plzeň in 1842.",
-        "source": "https://en.wikipedia.org/wiki/Pilsner"
+        "text": "Its flag shows a white three-towered temple.",
+        "source": "https://en.wikipedia.org/wiki/Flag_of_Cambodia"
       },
       {
-        "text": "It's the larger of the two countries made when a nation split peacefully on January 1, 1993.",
-        "source": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"
+        "text": "Angkor Wat, the largest religious monument in the world, is here.",
+        "source": "https://en.wikipedia.org/wiki/Angkor_Wat"
       }
     ],
     "didYouKnow": {
-      "text": "Its short English name was officially registered with the UN in 2016.",
-      "source": "https://en.wikipedia.org/wiki/Name_of_the_Czech_Republic"
+      "text": "Angkor Wat was first built as a Hindu temple in the 12th century.",
+      "source": "https://en.wikipedia.org/wiki/Angkor_Wat"
+    }
+  },
+  "2026-12-30": {
+    "answer": "Zimbabwe",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "Its Matobo Hills hold one of southern Africa's richest collections of ancient rock art.",
+        "source": "https://en.wikipedia.org/wiki/Matobo_National_Park"
+      },
+      {
+        "text": "It shares Lake Kariba, the world's largest man-made lake by volume, with a neighbor.",
+        "source": "https://en.wikipedia.org/wiki/Lake_Kariba"
+      },
+      {
+        "text": "In 2009 it issued a 100-trillion-dollar banknote.",
+        "source": "https://en.wikipedia.org/wiki/Zimbabwean_dollar"
+      },
+      {
+        "text": "Its town of Victoria Falls sits right beside the famous waterfall on the Zambezi.",
+        "source": "https://en.wikipedia.org/wiki/Victoria_Falls"
+      },
+      {
+        "text": "Its name means \"houses of stone,\" after a medieval city whose ruins still stand.",
+        "source": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+      }
+    ],
+    "didYouKnow": {
+      "text": "A soapstone bird carved at those ruins appears on its flag.",
+      "source": "https://en.wikipedia.org/wiki/Zimbabwe_Bird"
     }
   },
   "2026-12-31": {
@@ -2460,96 +2460,66 @@
     }
   },
   "2027-01-03": {
-    "answer": "Zimbabwe",
+    "answer": "Algeria",
     "difficulty": "medium",
     "clues": [
       {
-        "text": "Its Matobo Hills hold one of southern Africa's richest collections of ancient rock art.",
-        "source": "https://en.wikipedia.org/wiki/Matobo_National_Park"
+        "text": "The writer Albert Camus was born here.",
+        "source": "https://en.wikipedia.org/wiki/Albert_Camus"
       },
       {
-        "text": "It shares Lake Kariba, the world's largest man-made lake by volume, with a neighbor.",
-        "source": "https://en.wikipedia.org/wiki/Lake_Kariba"
+        "text": "Its Tassili n'Ajjer plateau holds thousands of prehistoric rock paintings.",
+        "source": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer"
       },
       {
-        "text": "In 2009 it issued a 100-trillion-dollar banknote.",
-        "source": "https://en.wikipedia.org/wiki/Zimbabwean_dollar"
+        "text": "The Sahara covers more than 80% of its land.",
+        "source": "https://en.wikipedia.org/wiki/Geography_of_Algeria"
       },
       {
-        "text": "Its town of Victoria Falls sits right beside the famous waterfall on the Zambezi.",
-        "source": "https://en.wikipedia.org/wiki/Victoria_Falls"
+        "text": "Zinedine Zidane's parents emigrated to France from its Kabylie region.",
+        "source": "https://en.wikipedia.org/wiki/Zinedine_Zidane"
       },
       {
-        "text": "Its name means \"houses of stone,\" after a medieval city whose ruins still stand.",
-        "source": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+        "text": "It's the largest country in Africa by area.",
+        "source": "https://en.wikipedia.org/wiki/List_of_African_countries_by_area"
       }
     ],
     "didYouKnow": {
-      "text": "A soapstone bird carved at those ruins appears on its flag.",
-      "source": "https://en.wikipedia.org/wiki/Zimbabwe_Bird"
+      "text": "It became Africa's largest country in 2011, when South Sudan split from Sudan.",
+      "source": "https://en.wikipedia.org/wiki/Sudan"
     }
   },
   "2027-01-04": {
-    "answer": "Cambodia",
+    "answer": "Switzerland",
     "difficulty": "medium",
     "clues": [
       {
-        "text": "Its Tonlé Sap River reverses direction every year in the rainy season.",
-        "source": "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap"
+        "text": "The World Wide Web was invented at a physics lab here in 1989.",
+        "source": "https://en.wikipedia.org/wiki/CERN"
       },
       {
-        "text": "Its currency is the riel, though U.S. dollars are used almost everywhere.",
-        "source": "https://en.wikipedia.org/wiki/Cambodian_riel"
+        "text": "Its Gotthard Base Tunnel, about 35 miles long, is the world's longest railway tunnel.",
+        "source": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel"
       },
       {
-        "text": "Tomb Raider (2001) filmed scenes at its tree-strangled temple of Ta Prohm.",
-        "source": "https://en.wikipedia.org/wiki/Ta_Prohm"
+        "text": "It has four national languages: German, French, Italian and Romansh.",
+        "source": "https://en.wikipedia.org/wiki/Languages_of_Switzerland"
       },
       {
-        "text": "Its flag shows a white three-towered temple.",
-        "source": "https://en.wikipedia.org/wiki/Flag_of_Cambodia"
+        "text": "The Red Cross was founded here, and its symbol is this country's flag with the colors swapped.",
+        "source": "https://en.wikipedia.org/wiki/Emblems_of_the_International_Red_Cross_and_Red_Crescent_Movement"
       },
       {
-        "text": "Angkor Wat, the largest religious monument in the world, is here.",
-        "source": "https://en.wikipedia.org/wiki/Angkor_Wat"
+        "text": "Its internet domain is .ch, from its official Latin name, Confoederatio Helvetica.",
+        "source": "https://en.wikipedia.org/wiki/Names_of_Switzerland"
       }
     ],
     "didYouKnow": {
-      "text": "Angkor Wat was first built as a Hindu temple in the 12th century.",
-      "source": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      "text": "Its constitution names no capital; Bern is officially called the \"federal city.\"",
+      "source": "https://en.wikipedia.org/wiki/Bern"
     }
   },
   "2027-01-05": {
-    "answer": "Denmark",
-    "difficulty": "easy",
-    "clues": [
-      {
-        "text": "It has the world's oldest amusement park still running, Bakken, opened in 1583.",
-        "source": "https://en.wikipedia.org/wiki/Dyrehavsbakken"
-      },
-      {
-        "text": "Its word \"hygge,\" a cozy kind of contentment, became a lifestyle trend worldwide.",
-        "source": "https://en.wikipedia.org/wiki/Hygge"
-      },
-      {
-        "text": "Its red flag with a white cross is often called the oldest national flag still in use.",
-        "source": "https://en.wikipedia.org/wiki/Flag_of_Denmark"
-      },
-      {
-        "text": "LEGO was founded here in 1932.",
-        "source": "https://en.wikipedia.org/wiki/The_Lego_Group"
-      },
-      {
-        "text": "Hans Christian Andersen wrote The Little Mermaid here, and a statue of her sits in its capital's harbor.",
-        "source": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)"
-      }
-    ],
-    "didYouKnow": {
-      "text": "The Little Mermaid statue is only about 4 feet tall.",
-      "source": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)"
-    }
-  },
-  "2027-01-06": {
     "answer": "Belize",
     "difficulty": "medium",
     "clues": [
@@ -2579,7 +2549,7 @@
       "source": "https://en.wikipedia.org/wiki/British_Honduras"
     }
   },
-  "2027-01-07": {
+  "2027-01-06": {
     "answer": "Cyprus",
     "difficulty": "medium",
     "clues": [
@@ -2607,6 +2577,36 @@
     "didYouKnow": {
       "text": "A 9,500-year-old grave here held a person buried with a cat, the oldest known sign of a pet cat.",
       "source": "https://en.wikipedia.org/wiki/Shillourokambos"
+    }
+  },
+  "2027-01-07": {
+    "answer": "Uganda",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "About half of the world's mountain gorillas live here.",
+        "source": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_National_Park"
+      },
+      {
+        "text": "Its Rwenzori range, the \"Mountains of the Moon,\" has glaciers almost on the equator.",
+        "source": "https://en.wikipedia.org/wiki/Rwenzori_Mountains"
+      },
+      {
+        "text": "A grey crowned crane stands in the middle of its flag.",
+        "source": "https://en.wikipedia.org/wiki/Flag_of_Uganda"
+      },
+      {
+        "text": "The Nile flows out of Lake Victoria at its town of Jinja.",
+        "source": "https://en.wikipedia.org/wiki/White_Nile"
+      },
+      {
+        "text": "Winston Churchill called it \"the Pearl of Africa.\"",
+        "source": "https://en.wikipedia.org/wiki/Uganda"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Lake Victoria, which it shares, is Africa's largest lake.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Victoria"
     }
   },
   "2027-01-08": {
@@ -2700,66 +2700,36 @@
     }
   },
   "2027-01-11": {
-    "answer": "Uganda",
+    "answer": "Lebanon",
     "difficulty": "medium",
     "clues": [
       {
-        "text": "About half of the world's mountain gorillas live here.",
-        "source": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_National_Park"
+        "text": "Its port of Byblos is one of the oldest continuously inhabited cities in the world.",
+        "source": "https://en.wikipedia.org/wiki/Byblos"
       },
       {
-        "text": "Its Rwenzori range, the \"Mountains of the Moon,\" has glaciers almost on the equator.",
-        "source": "https://en.wikipedia.org/wiki/Rwenzori_Mountains"
+        "text": "The Phoenicians, who spread an early alphabet across the Mediterranean, came from its coast.",
+        "source": "https://en.wikipedia.org/wiki/Phoenicia"
       },
       {
-        "text": "A grey crowned crane stands in the middle of its flag.",
-        "source": "https://en.wikipedia.org/wiki/Flag_of_Uganda"
+        "text": "Its Roman temples at Baalbek are among the largest Roman ruins anywhere.",
+        "source": "https://en.wikipedia.org/wiki/Baalbek"
       },
       {
-        "text": "The Nile flows out of Lake Victoria at its town of Jinja.",
-        "source": "https://en.wikipedia.org/wiki/White_Nile"
+        "text": "Keanu Reeves was born in its capital.",
+        "source": "https://en.wikipedia.org/wiki/Keanu_Reeves"
       },
       {
-        "text": "Winston Churchill called it \"the Pearl of Africa.\"",
-        "source": "https://en.wikipedia.org/wiki/Uganda"
+        "text": "A green cedar tree sits in the middle of its flag.",
+        "source": "https://en.wikipedia.org/wiki/Flag_of_Lebanon"
       }
     ],
     "didYouKnow": {
-      "text": "Lake Victoria, which it shares, is Africa's largest lake.",
-      "source": "https://en.wikipedia.org/wiki/Lake_Victoria"
+      "text": "Its name comes from an ancient word for \"white,\" after the snow on its mountains.",
+      "source": "https://en.wikipedia.org/wiki/Mount_Lebanon"
     }
   },
   "2027-01-12": {
-    "answer": "Austria",
-    "difficulty": "easy",
-    "clues": [
-      {
-        "text": "It has the world's oldest zoo still in operation, opened in 1752.",
-        "source": "https://en.wikipedia.org/wiki/Tiergarten_Sch%C3%B6nbrunn"
-      },
-      {
-        "text": "\"Silent Night\" was first performed here, on Christmas Eve 1818.",
-        "source": "https://en.wikipedia.org/wiki/Silent_Night"
-      },
-      {
-        "text": "The energy drink Red Bull was founded here.",
-        "source": "https://en.wikipedia.org/wiki/Red_Bull_GmbH"
-      },
-      {
-        "text": "The Sound of Music was set and filmed in its city of Salzburg.",
-        "source": "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)"
-      },
-      {
-        "text": "Mozart and Arnold Schwarzenegger were both born here.",
-        "source": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger"
-      }
-    ],
-    "didYouKnow": {
-      "text": "Schönbrunn Palace has 1,441 rooms.",
-      "source": "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace"
-    }
-  },
-  "2027-01-13": {
     "answer": "Kazakhstan",
     "difficulty": "medium",
     "clues": [
@@ -2789,7 +2759,7 @@
       "source": "https://en.wikipedia.org/wiki/Vostok_1"
     }
   },
-  "2027-01-14": {
+  "2027-01-13": {
     "answer": "Bahamas",
     "difficulty": "medium",
     "clues": [
@@ -2817,6 +2787,36 @@
     "didYouKnow": {
       "text": "It's made up of about 700 islands and more than 2,000 cays.",
       "source": "https://en.wikipedia.org/wiki/Geography_of_the_Bahamas"
+    }
+  },
+  "2027-01-14": {
+    "answer": "Oman",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "Frankincense trees in its Dhofar region have been tapped for their resin for thousands of years.",
+        "source": "https://en.wikipedia.org/wiki/Land_of_Frankincense"
+      },
+      {
+        "text": "In the 1800s its sultans also ruled Zanzibar and moved their court there.",
+        "source": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
+      },
+      {
+        "text": "Its Musandam exclave juts into the Strait of Hormuz.",
+        "source": "https://en.wikipedia.org/wiki/Musandam_Governorate"
+      },
+      {
+        "text": "Its port of Sohar is said to be the hometown of Sinbad the Sailor.",
+        "source": "https://en.wikipedia.org/wiki/Sohar"
+      },
+      {
+        "text": "It's the only sultanate on the Arabian Peninsula.",
+        "source": "https://en.wikipedia.org/wiki/Sultan"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Its Sultan Qaboos Grand Mosque holds one of the largest hand-woven carpets in the world.",
+      "source": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque"
     }
   },
   "2027-01-15": {
