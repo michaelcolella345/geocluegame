@@ -14,12 +14,14 @@ export function distanceMiles(a, b) {
   return 2 * EARTH_RADIUS_MI * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
-// Compass bearing in degrees (0 = north, 90 = east) for the shortest route from a to b.
+// Compass bearing in degrees (0 = north, 90 = east) from a to b, as it looks on the game's map.
+// The map is a flat, horizontally wrapping latitude/longitude grid, so the arrow follows a straight
+// line on that map (going the short way round east-west) rather than the great-circle route, which
+// would point e.g. Spain to Mexico "northwest" over the Atlantic even though Mexico sits west-southwest.
 export function bearing(a, b) {
-  const [la1, lo1, la2, lo2] = [a.lat, a.lon, b.lat, b.lon].map(rad);
-  const y = Math.sin(lo2 - lo1) * Math.cos(la2);
-  const x = Math.cos(la1) * Math.sin(la2) - Math.sin(la1) * Math.cos(la2) * Math.cos(lo2 - lo1);
-  return (deg(Math.atan2(y, x)) + 360) % 360;
+  const dLon = ((b.lon - a.lon + 540) % 360) - 180; // -180..180, shortest way around the wrap
+  const dLat = b.lat - a.lat;
+  return (deg(Math.atan2(dLon, dLat)) + 360) % 360;
 }
 
 const POINTS = ["north", "northeast", "east", "southeast", "south", "southwest", "west", "northwest"];
