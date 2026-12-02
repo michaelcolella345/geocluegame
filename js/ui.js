@@ -23,7 +23,8 @@ const closeness = (miles) => Math.max(4, Math.round(100 * (1 - Math.min(miles, 1
 let matcher, puzzles, day, game, liveMap;
 let everyone = null; // { puzzle, data } once "How everyone did" has loaded
 // The past day being replayed from the Past games calendar (js/archive.js), or null for today.
-// A replay is saved only in the calendar's history: no streak, stats, GoatCounter or "How everyone did".
+// A replay is saved only in the calendar's history: no streak, stats or "How everyone did", and its
+// results card leaves out the stats. GoatCounter counts it separately as "Archive: GeoClue N".
 let replay = null;
 
 function prettyDate(key) {
@@ -207,7 +208,7 @@ function resultHTML(rows) {
     <section class="everyone" id="everyone"${showEveryone() ? "" : " hidden"}>${showEveryone() ? everyoneHTML(everyone.data, myScore()) : ""}</section>
     <div class="dyk"><h3>Did you know?</h3><p>${esc(p.didYouKnow.text)}</p>
       <a href="${esc(p.didYouKnow.source)}" target="_blank" rel="noopener">Source</a></div>
-    ${statsHTML()}
+    ${replay ? "" : statsHTML()}
     <div class="btns"><button type="button" id="share-btn">Share</button>${hindsightButton()}</div>
     <p class="copied" id="copied" aria-live="polite"></p>
     ${replay
@@ -282,8 +283,11 @@ function submitGuess(raw) {
   if (error) { setMsg(error); return; }
   setMsg("");
   game = next;
-  if (replay) store.saveHistoryDay(day.dateKey, game);
-  else {
+  if (replay) {
+    store.saveHistoryDay(day.dateKey, game);
+    if (game.guesses.length === 1) track.archiveStarted("GeoClue", day.number);
+    if (game.done) track.archiveFinished("GeoClue", day.number);
+  } else {
     store.saveProgress(game);
     if (game.guesses.length === 1) track.started(day.number);
     if (game.done) {
