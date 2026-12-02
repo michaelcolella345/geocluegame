@@ -94,18 +94,19 @@ Hindsight matchups run out after **December 11, 2026**, the same day as GeoClue.
 
 # GeoClue fact-check: puzzles 2026-12-03 to 2027-01-30
 
-Fifty-nine puzzles (GeoClue #52 to #110), written in December 2026 with the new clue style: no "it borders..." clue 4 and no "its capital is..." clue 5. Clues 4 and 5 now point straight at the answer but still make you connect the dots (a name's origin, a famous person, a flag, an old name). Fifty are new countries. The other eight (Ethiopia, Oman, Egypt, Turkey, Brazil, Jordan, Switzerland, Bhutan) were scheduled for Dec 4–11 and have been moved and rewritten in the new style. Argentina (Dec 3) kept its date and answer but got new-style clues. Christmas week (Dec 20–25) has a Christmas clue in every puzzle, and Kiribati is on New Year's Day.
+Fifty-nine puzzles (GeoClue #52 to #110), written in December 2026 with the new clue style: no "it borders..." clue 4 and no "its capital is..." clue 5. Clues 4 and 5 now point straight at the answer but still make you connect the dots (a name's origin, a famous person, a flag, an old name). Fifty are new countries. The other eight (Ethiopia, Oman, Egypt, Turkey, Brazil, Jordan, Switzerland, Bhutan) were scheduled for Dec 4–11 and have been moved and rewritten in the new style. Argentina (Dec 3) kept its date and answer but got new-style clues. Christmas week (Dec 20–25) has a Christmas clue in every puzzle, and every two or three days before that a country with a real Christmas tradition gets one (Belgium, Guatemala, Hungary, Sweden, Trinidad and Tobago, Singapore), and Kiribati is on New Year's Day.
 
 The same status words as above apply. Everything not listed is well established. Source links are English Wikipedia article titles; I couldn't open Wikipedia from where I wrote these, so a click-through on a few is worthwhile.
 
 | Date | Country | Item | Status | Note |
 |---|---|---|---|---|
-| Dec 5 | Brazil | Clue 2: most plant species | Check | Widely stated (about 46,000 known species). Rankings depend on the survey. |
+| Dec 16 | Brazil | Clue 2: most plant species | Check | Widely stated (about 46,000 known species). Rankings depend on the survey. |
 | Dec 6 | Nigeria | Clue 2: Yoruba twin rate | Check | Widely reported as one of the highest in the world. Exact rates vary by study. |
 | Dec 14 | Bangladesh | Clue 1: Cox's Bazar about 75 miles | Check | Sources give 120 to 155 km. "About 75 miles" is the low end. |
-| Dec 16 | Hungary | Clue 1: Hévíz is the largest swimmable thermal lake | Check | The usual claim, including from the lake itself. |
-| Dec 17 | Botswana | Clue 2: about 130,000 elephants | Watch | The 2022 survey figure. Still the most of any country. |
-| Dec 17 | Botswana | Clue 3: top diamond producer by value | Watch | It trades first and second place with Russia by year. The clue says "one of". |
+| Dec 10 | Hungary | Clue 1: Hévíz is the largest swimmable thermal lake | Check | The usual claim, including from the lake itself. |
+| Dec 26 | Botswana | Clue 2: about 130,000 elephants | Watch | The 2022 survey figure. Still the most of any country. |
+| Dec 26 | Botswana | Clue 3: top diamond producer by value | Watch | It trades first and second place with Russia by year. The clue says "one of". |
+| Dec 7 | Guatemala | Clue 3: Quema del Diablo | OK | Held every December 7 at about 6 p.m., the start of the Christmas season there. |
 | Dec 22 | Czechia | Clue 3: carp in the bathtub | OK | A well-known Czech Christmas custom (also found in Slovakia and Poland), less common than it used to be. |
 | Jan 2 | United States | Clue 3: 134°F record | Check | The World Meteorological Organization still accepts the 1913 Death Valley reading, but some meteorologists doubt it. |
 | Jan 4 | Switzerland | Clue 4: Red Cross symbol is the Swiss flag reversed | OK | The Geneva Conventions say so explicitly. |
