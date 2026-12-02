@@ -1,0 +1,53 @@
+/* Christmas decorations, loaded only on the days set in js/config.js (HOLIDAY_FROM to HOLIDAY_TO). */
+
+html.holiday body { padding-top: 30px; }
+
+/* ---------- Santa hat on the first letter ---------- */
+.hat-letter { position: relative; display: inline-block; }
+.santa-hat {
+  position: absolute;
+  width: .95em;
+  left: -.2em;
+  top: -.42em;
+  transform: rotate(-16deg);
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .18));
+}
+
+/* ---------- String of lights across the top ---------- */
+.xmas-lights {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 42px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 5;
+}
+.xmas-lights svg { display: block; }
+.xmas-lights .wire { stroke: #2f3b36; }
+:root[data-theme="dark"] .xmas-lights .wire { stroke: #7d918a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .xmas-lights .wire { stroke: #7d918a; } }
+.xmas-lights .bulb ellipse:first-of-type { filter: drop-shadow(0 0 4px var(--c)); }
+.xmas-lights .bulb { animation: twinkle 2.4s ease-in-out infinite; animation-delay: var(--d); }
+@keyframes twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .45; }
+}
+
+/* ---------- Tinsel under the header ---------- */
+.tinsel {
+  height: 8px;
+  margin: 2px 0 12px;
+  border-radius: 4px;
+  background:
+    repeating-linear-gradient(115deg, rgba(255, 255, 255, .55) 0 2px, transparent 2px 7px),
+    repeating-linear-gradient(65deg, #c9302c 0 5px, #e8b931 5px 10px, #2c8a4e 10px 15px, #e8b931 15px 20px);
+  background-size: 200% 100%, auto;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .15);
+  animation: shimmer 6s linear infinite;
+}
+@keyframes shimmer { to { background-position: -200% 0, 0 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-lights .bulb, .tinsel { animation: none; }
+}

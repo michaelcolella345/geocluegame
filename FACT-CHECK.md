@@ -88,3 +88,33 @@ The matchups are built from the 357 events in `tools/hindsight/events.py`. The g
 - **Close calls:** no matchup is less than 2 years apart, so the order never depends on which month something happened.
 
 Hindsight matchups run out after **December 11, 2026**, the same day as GeoClue. See README.md for how to add more.
+
+
+---
+
+# GeoClue fact-check: puzzles 2026-12-04 to 2027-01-30
+
+Fifty-eight puzzles (GeoClue #53 to #110), written in December 2026 with the new clue style: no "it borders..." clue 4 and no "its capital is..." clue 5. Clues 4 and 5 now point straight at the answer but still make you connect the dots (a name's origin, a famous person, a flag, an old name). Fifty are new countries. The other eight (Ethiopia, Oman, Egypt, Turkey, Brazil, Jordan, Switzerland, Bhutan) were scheduled for Dec 4–11 and have been moved and rewritten in the new style. Christmas week (Dec 20–25) has a Christmas clue in every puzzle, and Kiribati is on New Year's Day.
+
+The same status words as above apply. Everything not listed is well established. Source links are English Wikipedia article titles; I couldn't open Wikipedia from where I wrote these, so a click-through on a few is worthwhile.
+
+| Date | Country | Item | Status | Note |
+|---|---|---|---|---|
+| Dec 5 | Brazil | Clue 2: most plant species | Check | Widely stated (about 46,000 known species). Rankings depend on the survey. |
+| Dec 6 | Nigeria | Clue 2: Yoruba twin rate | Check | Widely reported as one of the highest in the world. Exact rates vary by study. |
+| Dec 14 | Bangladesh | Clue 1: Cox's Bazar about 75 miles | Check | Sources give 120 to 155 km. "About 75 miles" is the low end. |
+| Dec 16 | Hungary | Clue 1: Hévíz is the largest swimmable thermal lake | Check | The usual claim, including from the lake itself. |
+| Dec 17 | Botswana | Clue 2: about 130,000 elephants | Watch | The 2022 survey figure. Still the most of any country. |
+| Dec 17 | Botswana | Clue 3: top diamond producer by value | Watch | It trades first and second place with Russia by year. The clue says "one of". |
+| Dec 22 | Czechia | Clue 3: carp in the bathtub | OK | A well-known Czech Christmas custom (also found in Slovakia and Poland), less common than it used to be. |
+| Jan 2 | United States | Clue 3: 134°F record | Check | The World Meteorological Organization still accepts the 1913 Death Valley reading, but some meteorologists doubt it. |
+| Jan 4 | Switzerland | Clue 4: Red Cross symbol is the Swiss flag reversed | OK | The Geneva Conventions say so explicitly. |
+| Jan 7 | Uganda | Clue 1: about half of mountain gorillas | Watch | Bwindi holds roughly half the world's population. |
+| Jan 8 | Suriname | Clue 1: biggest share of land under forest | Check | About 93%. Guyana and Gabon are close behind. |
+| Jan 14 | Oman | Clue 4: Sohar, home of Sinbad | OK | Sinbad is legendary. The clue says "is said to be". |
+| Jan 21 | Barbados | Clue 1: Mount Gay, oldest rum brand | Check | Based on a 1703 deed. It's the brand's own claim, widely repeated. |
+| Jan 24 | Bulgaria | Clue 1: share of the world's rose oil | Watch | Bulgaria and Turkey together make most of it. |
+| Jan 28 | Luxembourg | Clue 1: first country with free public transport | OK | Since March 2020. Some cities did it earlier, but it was the first whole country. |
+| Jan 29 | Moldova | Clue 1: largest wine collection | Watch | The Guinness record from 2005. |
+
+Hindsight matchups still run out after **December 11, 2026**. These puzzles cover GeoClue only.
