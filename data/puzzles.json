@@ -1590,33 +1590,33 @@
     }
   },
   "2026-12-05": {
-    "answer": "Brazil",
+    "answer": "Belgium",
     "difficulty": "easy",
     "clues": [
       {
-        "text": "It has been the world's largest coffee producer for more than 150 years.",
-        "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil"
+        "text": "The saxophone was invented by one of its people, Adolphe Sax.",
+        "source": "https://en.wikipedia.org/wiki/Adolphe_Sax"
       },
       {
-        "text": "It has more known plant species than any other country.",
-        "source": "https://en.wikipedia.org/wiki/Flora_of_Brazil"
+        "text": "Children here get their presents from Saint Nicholas on the morning of December 6, weeks before Christmas.",
+        "source": "https://en.wikipedia.org/wiki/Saint_Nicholas_Day"
       },
       {
-        "text": "Most of the Amazon rainforest lies within its borders.",
-        "source": "https://en.wikipedia.org/wiki/Amazon_rainforest"
+        "text": "Tintin and the Smurfs were both created by its comic artists.",
+        "source": "https://en.wikipedia.org/wiki/Belgian_comics"
       },
       {
-        "text": "It's the only country in the Americas with Portuguese as its official language.",
-        "source": "https://en.wikipedia.org/wiki/Portuguese_language"
+        "text": "Its capital is home to the headquarters of both the European Union and NATO.",
+        "source": "https://en.wikipedia.org/wiki/Brussels"
       },
       {
-        "text": "Its men's team has won a record five World Cups, and Rio's Carnival is the biggest in the world.",
-        "source": "https://en.wikipedia.org/wiki/Rio_Carnival"
+        "text": "Its little bronze statue of a boy peeing, Manneken Pis, has a wardrobe of more than 1,000 costumes.",
+        "source": "https://en.wikipedia.org/wiki/Manneken_Pis"
       }
     ],
     "didYouKnow": {
-      "text": "Its capital, Brasília, was built from scratch and inaugurated in 1960.",
-      "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia"
+      "text": "The Atomium, built for the 1958 World's Fair, is shaped like an iron crystal magnified 165 billion times.",
+      "source": "https://en.wikipedia.org/wiki/Atomium"
     }
   },
   "2026-12-06": {
@@ -1650,6 +1650,36 @@
     }
   },
   "2026-12-07": {
+    "answer": "Guatemala",
+    "difficulty": "medium",
+    "clues": [
+      {
+        "text": "Its Lake Atitlán is ringed by three volcanoes.",
+        "source": "https://en.wikipedia.org/wiki/Lake_Atitl%C3%A1n"
+      },
+      {
+        "text": "A Maya city in its jungle played the rebel base on Yavin 4 in the original 1977 Star Wars.",
+        "source": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      {
+        "text": "Every December 7 at 6 p.m., people here burn devil piñatas in bonfires to clean house before Christmas.",
+        "source": "https://en.wikipedia.org/wiki/Quema_del_Diablo"
+      },
+      {
+        "text": "Its national bird and its currency share a name: the quetzal.",
+        "source": "https://en.wikipedia.org/wiki/Guatemalan_quetzal"
+      },
+      {
+        "text": "It's the most populous country in Central America.",
+        "source": "https://en.wikipedia.org/wiki/Central_America"
+      }
+    ],
+    "didYouKnow": {
+      "text": "Antigua, its old colonial capital, was largely abandoned after earthquakes in 1773.",
+      "source": "https://en.wikipedia.org/wiki/Antigua_Guatemala"
+    }
+  },
+  "2026-12-08": {
     "answer": "Malaysia",
     "difficulty": "medium",
     "clues": [
@@ -1677,36 +1707,6 @@
     "didYouKnow": {
       "text": "The name of its capital, Kuala Lumpur, means \"muddy confluence.\"",
       "source": "https://en.wikipedia.org/wiki/Kuala_Lumpur"
-    }
-  },
-  "2026-12-08": {
-    "answer": "Belgium",
-    "difficulty": "easy",
-    "clues": [
-      {
-        "text": "The saxophone was invented by one of its people, Adolphe Sax.",
-        "source": "https://en.wikipedia.org/wiki/Adolphe_Sax"
-      },
-      {
-        "text": "It has three official languages: Dutch, French and German.",
-        "source": "https://en.wikipedia.org/wiki/Languages_of_Belgium"
-      },
-      {
-        "text": "Tintin and the Smurfs were both created by its comic artists.",
-        "source": "https://en.wikipedia.org/wiki/Belgian_comics"
-      },
-      {
-        "text": "Its capital is home to the headquarters of both the European Union and NATO.",
-        "source": "https://en.wikipedia.org/wiki/Brussels"
-      },
-      {
-        "text": "Its little bronze statue of a boy peeing, Manneken Pis, has a wardrobe of more than 1,000 costumes.",
-        "source": "https://en.wikipedia.org/wiki/Manneken_Pis"
-      }
-    ],
-    "didYouKnow": {
-      "text": "The Atomium, built for the 1958 World's Fair, is shaped like an iron crystal magnified 165 billion times.",
-      "source": "https://en.wikipedia.org/wiki/Atomium"
     }
   },
   "2026-12-09": {
@@ -1740,33 +1740,33 @@
     }
   },
   "2026-12-10": {
-    "answer": "Guatemala",
+    "answer": "Hungary",
     "difficulty": "medium",
     "clues": [
       {
-        "text": "Its Lake Atitlán is ringed by three volcanoes.",
-        "source": "https://en.wikipedia.org/wiki/Lake_Atitl%C3%A1n"
+        "text": "Its Lake Hévíz is the largest thermal lake in the world you can swim in.",
+        "source": "https://en.wikipedia.org/wiki/Lake_H%C3%A9v%C3%ADz"
       },
       {
-        "text": "A Maya city in its jungle played the rebel base on Yavin 4 in the original 1977 Star Wars.",
-        "source": "https://en.wikipedia.org/wiki/Tikal"
+        "text": "Its Christmas trees are hung with szaloncukor, fondant sweets wrapped in shiny foil.",
+        "source": "https://en.wikipedia.org/wiki/Szaloncukor"
       },
       {
-        "text": "More than 20 Mayan languages are spoken here.",
-        "source": "https://en.wikipedia.org/wiki/Languages_of_Guatemala"
+        "text": "The Rubik's Cube was invented here in 1974.",
+        "source": "https://en.wikipedia.org/wiki/Rubik%27s_Cube"
       },
       {
-        "text": "Its national bird and its currency share a name: the quetzal.",
-        "source": "https://en.wikipedia.org/wiki/Guatemalan_quetzal"
+        "text": "Paprika is its signature spice, and goulash is its best-known dish.",
+        "source": "https://en.wikipedia.org/wiki/Goulash"
       },
       {
-        "text": "It's the most populous country in Central America.",
-        "source": "https://en.wikipedia.org/wiki/Central_America"
+        "text": "Its people call themselves Magyars.",
+        "source": "https://en.wikipedia.org/wiki/Hungarians"
       }
     ],
     "didYouKnow": {
-      "text": "Antigua, its old colonial capital, was largely abandoned after earthquakes in 1773.",
-      "source": "https://en.wikipedia.org/wiki/Antigua_Guatemala"
+      "text": "Its Parliament Building in Budapest has 691 rooms.",
+      "source": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building"
     }
   },
   "2026-12-11": {
@@ -1902,8 +1902,8 @@
         "source": "https://en.wikipedia.org/wiki/Steelpan"
       },
       {
-        "text": "Calypso music and the limbo dance both trace their roots here.",
-        "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+        "text": "At Christmas, parang bands go door to door here singing carols in Spanish, even though English is the official language.",
+        "source": "https://en.wikipedia.org/wiki/Parang"
       },
       {
         "text": "Nicki Minaj was born here.",
@@ -1920,63 +1920,63 @@
     }
   },
   "2026-12-16": {
-    "answer": "Hungary",
-    "difficulty": "medium",
+    "answer": "Brazil",
+    "difficulty": "easy",
     "clues": [
       {
-        "text": "Its Lake Hévíz is the largest thermal lake in the world you can swim in.",
-        "source": "https://en.wikipedia.org/wiki/Lake_H%C3%A9v%C3%ADz"
+        "text": "It has been the world's largest coffee producer for more than 150 years.",
+        "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil"
       },
       {
-        "text": "Its language isn't Indo-European; its distant relatives include Finnish and Estonian.",
-        "source": "https://en.wikipedia.org/wiki/Uralic_languages"
+        "text": "It has more known plant species than any other country.",
+        "source": "https://en.wikipedia.org/wiki/Flora_of_Brazil"
       },
       {
-        "text": "The Rubik's Cube was invented here in 1974.",
-        "source": "https://en.wikipedia.org/wiki/Rubik%27s_Cube"
+        "text": "Most of the Amazon rainforest lies within its borders.",
+        "source": "https://en.wikipedia.org/wiki/Amazon_rainforest"
       },
       {
-        "text": "Paprika is its signature spice, and goulash is its best-known dish.",
-        "source": "https://en.wikipedia.org/wiki/Goulash"
+        "text": "It's the only country in the Americas with Portuguese as its official language.",
+        "source": "https://en.wikipedia.org/wiki/Portuguese_language"
       },
       {
-        "text": "Its people call themselves Magyars.",
-        "source": "https://en.wikipedia.org/wiki/Hungarians"
+        "text": "Its men's team has won a record five World Cups, and Rio's Carnival is the biggest in the world.",
+        "source": "https://en.wikipedia.org/wiki/Rio_Carnival"
       }
     ],
     "didYouKnow": {
-      "text": "Its Parliament Building in Budapest has 691 rooms.",
-      "source": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building"
+      "text": "Its capital, Brasília, was built from scratch and inaugurated in 1960.",
+      "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia"
     }
   },
   "2026-12-17": {
-    "answer": "Botswana",
-    "difficulty": "medium",
+    "answer": "Singapore",
+    "difficulty": "easy",
     "clues": [
       {
-        "text": "Its Okavango Delta is a river delta that never reaches the sea; it spreads out and dries up in the Kalahari.",
-        "source": "https://en.wikipedia.org/wiki/Okavango_Delta"
+        "text": "Its airport has the world's tallest indoor waterfall, about 130 feet high.",
+        "source": "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
       },
       {
-        "text": "It has more elephants than any other country, about 130,000.",
-        "source": "https://en.wikipedia.org/wiki/African_bush_elephant"
+        "text": "Selling chewing gum has been banned here since 1992.",
+        "source": "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore"
       },
       {
-        "text": "It's one of the world's biggest diamond producers by value.",
-        "source": "https://en.wikipedia.org/wiki/Debswana"
+        "text": "Its Orchard Road shopping street puts up one of Asia's best-known Christmas light displays, with no winter in sight.",
+        "source": "https://en.wikipedia.org/wiki/Orchard_Road"
       },
       {
-        "text": "The No. 1 Ladies' Detective Agency novels are set here.",
-        "source": "https://en.wikipedia.org/wiki/The_No._1_Ladies%27_Detective_Agency"
+        "text": "Crazy Rich Asians was set and mostly filmed here.",
+        "source": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians_(film)"
       },
       {
-        "text": "It was the British protectorate of Bechuanaland until independence in 1966.",
-        "source": "https://en.wikipedia.org/wiki/Bechuanaland_Protectorate"
+        "text": "Its name comes from Sanskrit words meaning \"Lion City.\"",
+        "source": "https://en.wikipedia.org/wiki/Name_of_Singapore"
       }
     ],
     "didYouKnow": {
-      "text": "Its currency, the pula, means \"rain\" in Setswana.",
-      "source": "https://en.wikipedia.org/wiki/Botswana_pula"
+      "text": "It has four official languages: English, Malay, Mandarin and Tamil.",
+      "source": "https://en.wikipedia.org/wiki/Languages_of_Singapore"
     }
   },
   "2026-12-18": {
@@ -2220,33 +2220,33 @@
     }
   },
   "2026-12-26": {
-    "answer": "Singapore",
-    "difficulty": "easy",
+    "answer": "Botswana",
+    "difficulty": "medium",
     "clues": [
       {
-        "text": "Its airport has the world's tallest indoor waterfall, about 130 feet high.",
-        "source": "https://en.wikipedia.org/wiki/Jewel_Changi_Airport"
+        "text": "Its Okavango Delta is a river delta that never reaches the sea; it spreads out and dries up in the Kalahari.",
+        "source": "https://en.wikipedia.org/wiki/Okavango_Delta"
       },
       {
-        "text": "Selling chewing gum has been banned here since 1992.",
-        "source": "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore"
+        "text": "It has more elephants than any other country, about 130,000.",
+        "source": "https://en.wikipedia.org/wiki/African_bush_elephant"
       },
       {
-        "text": "It held Formula One's first-ever night race, in 2008.",
-        "source": "https://en.wikipedia.org/wiki/Singapore_Grand_Prix"
+        "text": "It's one of the world's biggest diamond producers by value.",
+        "source": "https://en.wikipedia.org/wiki/Debswana"
       },
       {
-        "text": "Crazy Rich Asians was set and mostly filmed here.",
-        "source": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians_(film)"
+        "text": "The No. 1 Ladies' Detective Agency novels are set here.",
+        "source": "https://en.wikipedia.org/wiki/The_No._1_Ladies%27_Detective_Agency"
       },
       {
-        "text": "Its name comes from Sanskrit words meaning \"Lion City.\"",
-        "source": "https://en.wikipedia.org/wiki/Name_of_Singapore"
+        "text": "It was the British protectorate of Bechuanaland until independence in 1966.",
+        "source": "https://en.wikipedia.org/wiki/Bechuanaland_Protectorate"
       }
     ],
     "didYouKnow": {
-      "text": "It has four official languages: English, Malay, Mandarin and Tamil.",
-      "source": "https://en.wikipedia.org/wiki/Languages_of_Singapore"
+      "text": "Its currency, the pula, means \"rain\" in Setswana.",
+      "source": "https://en.wikipedia.org/wiki/Botswana_pula"
     }
   },
   "2026-12-27": {
