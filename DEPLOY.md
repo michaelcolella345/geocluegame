@@ -213,15 +213,25 @@ Until you finish step B below, nothing changes for players: Past games stay open
 1. On GitHub, open `js/config.js`, tap the pencil, and paste your Client ID between the quotes on the `GOOGLE_CLIENT_ID: ""` line, so it looks like `GOOGLE_CLIENT_ID: "1234-abcd.apps.googleusercontent.com",`. Tap **Commit changes**. The site updates in a minute or two.
 2. Open geocluegame.com, tap ☰ → **Past games**, tap an earlier day, and sign in to check it works.
 
-**C. Your private player list**
+**C. Seeing your player list**
 
-1. In Cloudflare → **Workers & Pages** → **geocluegame** → **Settings** → **Variables and Secrets**, tap **+ Add**. **Type:** Secret, **Variable name:** `PLAYERS_KEY`, **Value:** a long made-up key (20+ letters and numbers). Tap **Deploy**. (If you skip this, the Contact us key `INBOX_KEY` works here too.)
-2. Open `https://geocluegame.com/players?key=` followed by your key, and bookmark it or add it to your Home Screen.
-3. It shows how many players have signed up, new and active this week, and how many want emails, then every player with their email, name, country, join date, last visit and games played. **Download the list** gives a spreadsheet file (opens in Numbers, Excel or Google Sheets).
-4. **Only email people marked "wants emails"**, and include an unsubscribe link (US law, CAN-SPAM, requires one in marketing email). When someone asks to be removed or deleted, tap **Delete** next to them.
-5. Keep the address private: anyone with it can see the emails. If it leaks, change `PLAYERS_KEY` and make a new bookmark.
+The list is never shown on the website. You see it only inside your Cloudflare account:
 
-**Players can delete their own account** from ☰ → Past games → **Delete account**. That removes them from your list straight away.
+1. Go to <https://dash.cloudflare.com> and sign in.
+2. Open **Workers & Pages** in the left menu, then **Durable Objects** (or search "Durable Objects" in the top search bar).
+3. Tap the namespace whose class is **Accounts** (it belongs to the geocluegame Worker).
+4. Tap **Data Studio**. When it asks for a Durable Object name, type `accounts` (lowercase).
+5. Tap the **players** table. Each row is one player: `email`, `name`, `news` (1 = ticked "Email me about new games", 0 = didn't), `joined`, `last_seen`, `country`, and `history` (the days they've played).
+
+Handy searches in Data Studio's **Query** tab (type one in and tap **Run**):
+
+- How many players: `SELECT COUNT(*) FROM players`
+- Emails of people who want emails: `SELECT email, name FROM players WHERE news = 1`
+- Newest first: `SELECT email, name, joined FROM players ORDER BY joined DESC`
+
+**Only email people with `news` = 1**, and include an unsubscribe link (US law, CAN-SPAM, requires one in marketing email). Avoid editing or deleting rows in Data Studio unless someone asks to be removed; players can also delete themselves (below). Data Studio reads count toward Cloudflare's usage, but a look now and then is well within the free allowance.
+
+**Players can delete their own account** from ☰ → Past games → **Delete account**. That removes them from the players table straight away.
 
 **Turning it off:** in `js/config.js` change `SIGN_IN_FOR_PAST_GAMES: true` to `false`. Past games open to everyone again and nobody is asked to sign in. Accounts already made stay in your list.
 

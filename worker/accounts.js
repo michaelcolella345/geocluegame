@@ -6,12 +6,11 @@
 // the same green days on every device. It all lives in one Durable Object on GeoClue's own Cloudflare
 // account. Nothing is sent to any other company.
 //
-// Michael's private list of players: /players?key=YOUR_KEY (and /players.csv?key=YOUR_KEY to download it).
-// The key is the Worker secret PLAYERS_KEY (or INBOX_KEY, the "Contact us" key, if PLAYERS_KEY isn't set).
+// There is deliberately no web page that lists players. Michael views the list in the Cloudflare
+// dashboard: Durable Objects -> the Accounts namespace -> Data Studio -> name "accounts" -> players table.
 import { DurableObject } from "cloudflare:workers";
 import { CONFIG } from "../js/config.js";
-import { page, esc } from "./contact.js";
-import { mergeHistory, playedCount } from "../js/history.js";
+import { mergeHistory } from "../js/history.js";
 
 const COOKIE = "gc_session";
 const SESSION_DAYS = 180;
@@ -79,11 +78,6 @@ export class Accounts extends DurableObject {
   remove(id) {
     this.sql.exec("DELETE FROM sessions WHERE id = ?", id);
     this.sql.exec("DELETE FROM players WHERE id = ?", id);
-  }
-
-  list() {
-    return this.sql.exec("SELECT id, email, name, news, joined, last_seen, country, history FROM players ORDER BY joined DESC").toArray()
-      .map(({ history, ...p }) => ({ ...p, played: playedCount(JSON.parse(history || "{}")) }));
   }
 }
 
@@ -208,72 +202,4 @@ export async function accountsApi(request, env) {
     return json({ signedIn: false, deleted: true }, 200, { "set-cookie": sessionCookie("", 0) });
   }
   return json({ error: "Not found" }, 404);
-}
-
-// ---------- Michael's private player list ----------
-async function keyOk(given, env) {
-  const secret = env.PLAYERS_KEY || env.INBOX_KEY;
-  if (!secret || !given) return false;
-  const [a, b] = await Promise.all([sha256(String(given)), sha256(String(secret))]);
-  let diff = 0;
-  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
-  return diff === 0;
-}
-const day = (iso) => new Date(iso).toLocaleDateString("en-US", { timeZone: "America/Chicago", dateStyle: "medium" });
-const csvCell = (v) => {
-  let s = String(v ?? "");
-  if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`; // stops spreadsheet apps treating a value as a formula
-  return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
-};
-
-// GET /players?key=... (the list), GET /players.csv?key=... (a download), POST /players (Delete button).
-export async function playersPage(request, env) {
-  const url = new URL(request.url);
-  if (!env.PLAYERS_KEY && !env.INBOX_KEY) {
-    return page("Players", `<h1>Player list not set up yet</h1><p>Add a secret called <b>PLAYERS_KEY</b> to the geocluegame Worker in Cloudflare (Settings, then Variables and Secrets), then open this page again with <b>?key=</b> and that secret on the end of the address.</p>`);
-  }
-  let key = url.searchParams.get("key");
-  let form = null;
-  if (request.method === "POST") {
-    form = await request.formData().catch(() => null);
-    key = form?.get("key");
-  }
-  if (!(await keyOk(key, env))) return page("Not found", `<h1>Not found</h1>`, 404);
-
-  const box = store(env);
-  if (request.method === "POST") {
-    const id = form.get("delete");
-    if (typeof id === "string" && id.startsWith("google:")) await box.remove(id);
-    return Response.redirect(`${url.origin}/players?key=${encodeURIComponent(key)}`, 303);
-  }
-
-  const players = await box.list();
-  if (url.pathname === "/players.csv") {
-    const rows = [["email", "name", "wants_emails", "joined", "last_seen", "country", "games_played"],
-      ...players.map((p) => [p.email, p.name, p.news ? "yes" : "no", p.joined, p.last_seen, p.country, p.played])];
-    return new Response(rows.map((r) => r.map(csvCell).join(",")).join("\r\n") + "\r\n", {
-      headers: {
-        "content-type": "text/csv; charset=utf-8",
-        "content-disposition": `attachment; filename="geoclue-players-${new Date().toISOString().slice(0, 10)}.csv"`,
-        "cache-control": "no-store",
-        "x-robots-tag": "noindex",
-      },
-    });
-  }
-
-  const week = Date.now() - 7 * 864e5;
-  const newThisWeek = players.filter((p) => Date.parse(p.joined) > week).length;
-  const activeThisWeek = players.filter((p) => Date.parse(p.last_seen) > week).length;
-  const wantEmails = players.filter((p) => p.news).length;
-  const k = encodeURIComponent(key);
-  const items = players.map((p) => `<article>
-    <div class="meta"><span class="tag">${esc(p.email)}</span>${p.name ? `<span>${esc(p.name)}</span>` : ""}${p.country ? `<span>${esc(p.country)}</span>` : ""}</div>
-    <p class="muted">Joined ${esc(day(p.joined))} · last visit ${esc(day(p.last_seen))} · ${p.played} game${p.played === 1 ? "" : "s"} played · ${p.news ? "<b>wants emails</b>" : "no emails"}</p>
-    <form method="post"><input type="hidden" name="key" value="${esc(key)}"><input type="hidden" name="delete" value="${esc(p.id)}"><button type="submit">Delete</button></form>
-  </article>`).join("");
-  return page("Players", `<h1>GeoClue players</h1>
-    <p><b>${players.length}</b> signed up · <b>${newThisWeek}</b> new this week · <b>${activeThisWeek}</b> visited this week · <b>${wantEmails}</b> want emails</p>
-    <p><a href="/players.csv?key=${k}">Download the list (CSV, opens in Numbers, Excel or Google Sheets)</a></p>
-    <p class="muted">Only email the people marked "wants emails", and include a way to unsubscribe. Keep this page's address private: anyone with it can see these emails.</p>
-    ${items || `<p class="muted">Nobody has signed in yet.</p>`}`);
 }

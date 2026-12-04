@@ -31,7 +31,7 @@ assets/               favicon, social preview image, fonts, map/terrain.jpg
 tools/validate.js     checks the data files for mistakes
 tools/map/            scripts that made the map image and outlines
 worker/index.js       the small server that tallies "How everyone did"
-worker/accounts.js    player accounts (Sign in with Google) for Past games, and the private /players list
+worker/accounts.js    player accounts (Sign in with Google) for Past games (list viewable only in Cloudflare)
 js/account.js         the sign-in box and account controls in the browser
 privacy.html, terms.html   the privacy policy and terms of use
 ```
