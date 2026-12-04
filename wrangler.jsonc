@@ -7,20 +7,23 @@
     "directory": "./",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*", "/inbox"]
+    "run_worker_first": ["/api/*"]
   },
   // One tally per puzzle. Cloudflare creates the storage on the first deploy; nothing to set up.
   "durable_objects": {
     "bindings": [
       { "name": "TALLY", "class_name": "PuzzleTally" },
-      // "Contact us" messages (worker/contact.js). Also created automatically on the first deploy.
-      { "name": "INBOX", "class_name": "ContactInbox" }
+      // Counts "Contact us" messages to stop spam (worker/contact.js). Also created automatically.
+      { "name": "CONTACT_LIMITS", "class_name": "ContactLimits" }
     ]
   },
   "migrations": [
     { "tag": "v1", "new_sqlite_classes": ["PuzzleTally"] },
-    { "tag": "v2", "new_sqlite_classes": ["ContactInbox"] }
+    { "tag": "v2", "new_sqlite_classes": ["ContactLimits"] }
   ],
+  // Lets the "Contact us" form email each message to you (worker/contact.js). The address it goes to is
+  // the CONTACT_TO secret in the Cloudflare dashboard, so it isn't written in this public repo.
+  "send_email": [{ "name": "EMAIL" }],
   // Pull request preview builds need this block, even empty. The site has no settings that differ in previews.
   "previews": {}
 }

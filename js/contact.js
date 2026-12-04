@@ -1,5 +1,5 @@
-// The Contact us page: sends the form to the site's own server (worker/contact.js). Nothing goes
-// to any outside service. Messages are read privately at /inbox (see DEPLOY.md).
+// The Contact us page: sends the form to the site's own server (worker/contact.js), which emails it
+// to GeoClue. Nothing goes to any outside service. Setup: DEPLOY.md.
 import "./nav.js";
 import * as track from "./track.js";
 import { CONFIG } from "./config.js";
