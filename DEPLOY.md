@@ -157,28 +157,25 @@ If you have Node.js on your computer, run `node tools/validate.js` before upload
 
 Run the game on your computer (see the README) and open `http://localhost:8000/?date=2026-11-20`. The `?date=` trick only works on your own computer, never on the live site.
 
-### Reading "Contact us" messages
+### Getting "Contact us" messages by email
 
-The **Contact us** page (in the ☰ menu) saves each message on the site's own Cloudflare storage. Nothing is emailed or sent to another company. You read them on a private page that only opens with your own key.
+The **Contact us** page (in the ☰ menu) emails each message to you. Cloudflare sends it from `contact@geocluegame.com`. If the player left their email address, just hit **Reply** in your email app to answer them. Messages are not kept anywhere on the site.
 
-**One-time setup (about 3 minutes, works on an iPhone):**
+**One-time setup (about 5 minutes, works on an iPhone).** Until it's done, the form tells players it isn't switched on yet.
 
-1. Make up a long key, like a password nobody needs to remember: 20 or more letters and numbers, no spaces (for example, let your iPhone's password suggestion make one, or use the one Claude gave you). Copy it.
-2. Go to <https://dash.cloudflare.com> and sign in.
-3. Tap **Workers & Pages**, then the **geocluegame** Worker.
-4. Tap **Settings**, then find **Variables and Secrets** and tap **+ Add**.
-5. Set **Type** to **Secret**, **Variable name** to `INBOX_KEY` (exactly like that, capitals and underscore), and paste your key into **Value**.
-6. Tap **Deploy** (or **Save and deploy**). It takes effect in under a minute.
-7. On your phone, open `https://geocluegame.com/inbox?key=` followed by your key, for example `https://geocluegame.com/inbox?key=PASTE-YOUR-KEY-HERE`.
-8. Tap the Share button and choose **Add to Home Screen** or **Add Bookmark**, so you can open it in one tap from now on.
+1. Go to <https://dash.cloudflare.com> and sign in.
+2. Open **Email Routing**. It is under **Compute** → **Email Service** → **Email Routing**, or tap your **geocluegame.com** domain and look for **Email** → **Email Routing**. If Cloudflare asks to turn it on, tap **Enable** and then **Add records and enable**. This lets geocluegame.com send email and doesn't change the website.
+3. Go to the **Destination addresses** tab, type the email address where you want messages to arrive (the GeoClue email), and submit it.
+4. Open that inbox. You'll have an email from Cloudflare. Tap **Verify email address**.
+5. Back in Cloudflare, tap **Workers & Pages**, then the **geocluegame** Worker, then **Settings**, then **Variables and Secrets**, then **+ Add**.
+6. Set **Type** to **Secret**, **Variable name** to `CONTACT_TO` (exactly like that), and **Value** to that same email address. Tap **Deploy**.
+7. Test it: open geocluegame.com, tap ☰, then **Contact us**, and send yourself a message. It should arrive within a minute. Check spam the first time and mark it "Not spam".
 
-**Reading messages:** open that bookmark. Messages show newest first with the topic (Suggestion, Puzzle problem, Something's broken, Just saying hi), which game, the time in Central Time, and the sender's country. If they left an email, tap it to reply. Tap **Delete** to remove one you've dealt with (there's no undo).
+Your address lives only in Cloudflare, so it never appears in this public GitHub repo.
 
-**Keep the address private.** Anyone with the full address can read and delete messages. If it ever leaks, change the `INBOX_KEY` secret in step 5 and make a new bookmark.
+**Spam protection:** each person can send 5 messages an hour, the whole site sends at most 300 a day, and a hidden trap field plus a 3-second minimum quietly drops most bots.
 
-**Spam protection:** each person can send 5 messages an hour, the whole site accepts at most 300 a day, and a hidden trap field plus a 3-second minimum quietly drops most bots. The site keeps the newest 2,000 messages.
-
-**Turning it off:** in `js/config.js` change `CONTACT: true` to `CONTACT: false`. "Contact us" disappears from the menu and the site stops accepting new messages. Messages already saved stay in the inbox.
+**Turning it off:** in `js/config.js` change `CONTACT: true` to `CONTACT: false`. "Contact us" disappears from the menu and the site stops accepting messages.
 
 ### Player accounts (sign-in for Past games)
 

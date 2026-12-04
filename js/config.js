@@ -56,8 +56,7 @@ export const CONFIG = {
   HINDSIGHT_STATS: true,
 
   // "Contact us" in the ☰ menu: a form for suggestions, puzzle problems and bug reports (contact.html).
-  // Messages are read at geocluegame.com/inbox?key=YOUR_KEY (see DEPLOY.md). Set to false to hide it
-  // and stop accepting messages.
+  // Each message is emailed to you (setup in DEPLOY.md). Set to false to hide it and stop accepting messages.
   CONTACT: true,
 
   // Christmas decorations on every page (a Santa hat on the first letter of the title, falling snow, a string

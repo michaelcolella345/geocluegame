@@ -3,10 +3,10 @@
 // Cloudflare exactly as before. Each puzzle's tally lives in its own Durable Object.
 import { DurableObject } from "cloudflare:workers";
 import { CONFIG } from "../js/config.js";
-import { contact, inboxPage } from "./contact.js";
+import { contact } from "./contact.js";
 import { accountsApi } from "./accounts.js";
 
-export { ContactInbox } from "./contact.js";
+export { ContactLimits } from "./contact.js";
 export { Accounts } from "./accounts.js";
 
 const SCORES = ["1", "2", "3", "4", "5", "X"];
@@ -70,7 +70,6 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === "/api/hindsight") return hindsight(request, env, url);
     if (url.pathname === "/api/contact") return contact(request, env);
-    if (url.pathname === "/inbox") return inboxPage(request, env);
     if (url.pathname.startsWith("/api/auth/") || url.pathname === "/api/me" || url.pathname.startsWith("/api/me/")) return accountsApi(request, env);
     if (url.pathname !== "/api/results") return env.ASSETS.fetch(request);
 
