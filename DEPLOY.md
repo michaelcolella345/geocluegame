@@ -161,15 +161,20 @@ Run the game on your computer (see the README) and open `http://localhost:8000/?
 
 The **Contact us** page (in the ☰ menu) emails each message to you. Cloudflare sends it from `contact@geocluegame.com`. If the player left their email address, just hit **Reply** in your email app to answer them. Messages are not kept anywhere on the site.
 
-**One-time setup (about 5 minutes, works on an iPhone).** Until it's done, the form tells players it isn't switched on yet.
+**One-time setup (about 10 minutes, works on an iPhone).** Until it's done, the form tells players it isn't switched on yet.
 
-1. Go to <https://dash.cloudflare.com> and sign in.
-2. Open **Email Routing**. It is under **Compute** → **Email Service** → **Email Routing**, or tap your **geocluegame.com** domain and look for **Email** → **Email Routing**. If Cloudflare asks to turn it on, tap **Enable** and then **Add records and enable**. This lets geocluegame.com send email and doesn't change the website.
-3. Go to the **Destination addresses** tab, type the email address where you want messages to arrive (the GeoClue email), and submit it.
-4. Open that inbox. You'll have an email from Cloudflare. Tap **Verify email address**.
-5. Back in Cloudflare, tap **Workers & Pages**, then the **geocluegame** Worker, then **Settings**, then **Variables and Secrets**, then **+ Add**.
-6. Set **Type** to **Secret**, **Variable name** to `CONTACT_TO` (exactly like that), and **Value** to that same email address. Tap **Deploy**.
-7. Test it: open geocluegame.com, tap ☰, then **Contact us**, and send yourself a message. It should arrive within a minute. Check spam the first time and mark it "Not spam".
+Your geocluegame.com email runs on **Zoho**, so use Cloudflare's **Email Sending**, not **Email Routing**. Email Routing would need you to delete Zoho's MX records, which would stop your Zoho email working. Never delete the `mx.zoho.com` records.
+
+1. Go to <https://dash.cloudflare.com> and sign in. Go to **Compute** → **Email Service** → **Email Sending**.
+2. Tap **Onboard Domain** and pick **geocluegame.com**, then **Done**. This only adds records on a `cf-bounce` subdomain, plus a `_dmarc` record. It doesn't touch Zoho or the website.
+3. Soften that new `_dmarc` record so it can never block your own Zoho emails: go to your **geocluegame.com** domain → **DNS** → **Records**, tap the TXT record named `_dmarc`, change its content to `v=DMARC1; p=none;` and save.
+4. Go to **Compute** → **Email Service** → **Email Routing** → **Destination addresses**. Add the email address where you want messages to arrive (your GeoClue Zoho address). You don't need to turn Email Routing on for this, and if it offers to onboard the domain, skip that.
+5. Open that inbox in Zoho. You'll have an email from Cloudflare. Tap **Verify email address**.
+6. Back in Cloudflare, tap **Workers & Pages**, then the **geocluegame** Worker, then **Settings**, then **Variables and Secrets**, then **+ Add**.
+7. Set **Type** to **Secret**, **Variable name** to `CONTACT_TO` (exactly like that), and **Value** to that same email address. Tap **Deploy**.
+8. Test it: open geocluegame.com, tap ☰, then **Contact us**, and send yourself a message. It should arrive within a minute. Check spam the first time and mark it "Not spam".
+
+Want a separate address just for these, like `feedback@geocluegame.com`? Make it in **Zoho** (as an alias or a new mailbox), not in Cloudflare, then use it in steps 4 and 7.
 
 Your address lives only in Cloudflare, so it never appears in this public GitHub repo.
 
