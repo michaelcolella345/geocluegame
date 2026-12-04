@@ -2,7 +2,7 @@
 
 A free daily geography trivia game. Each day there's one mystery country and five clues, ordered from hardest to easiest. Every wrong guess unlocks the next clue and tells you how far off you were and which direction to head.
 
-It's a plain static website (HTML, CSS and JavaScript, with no build step and no accounts), plus one small Cloudflare Worker that tallies "How everyone did", all hosted free on Cloudflare.
+It's a plain static website (HTML, CSS and JavaScript, with no build step), plus one small Cloudflare Worker that tallies "How everyone did", keeps Contact us messages, and holds the optional player accounts for Past games, all hosted free on Cloudflare.
 
 ## Run it on your computer
 
@@ -31,6 +31,9 @@ assets/               favicon, social preview image, fonts, map/terrain.jpg
 tools/validate.js     checks the data files for mistakes
 tools/map/            scripts that made the map image and outlines
 worker/index.js       the small server that tallies "How everyone did"
+worker/accounts.js    player accounts (Sign in with Google) for Past games, and the private /players list
+js/account.js         the sign-in box and account controls in the browser
+privacy.html, terms.html   the privacy policy and terms of use
 ```
 
 ## Settings

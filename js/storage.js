@@ -58,11 +58,28 @@ export const markHindsightHelpSeen = () => set("hindsight:seenHelp", true);
 export const loadHistory = () => get("history", {}) || {};
 export function saveHistoryDay(dateKey, g) {
   set("history", { ...loadHistory(), [dateKey]: { guesses: g.guesses, done: g.done, won: g.won } });
+  historyChanged();
 }
 export const loadHindsightHistory = () => get("hindsight:history", {}) || {};
 export function saveHindsightHistoryDay(dateKey, picks) {
   set("hindsight:history", { ...loadHindsightHistory(), [dateKey]: { picks } });
+  historyChanged();
 }
+// Tells js/account.js to copy the history to the player's account, if they're signed in.
+function historyChanged() {
+  try { dispatchEvent(new Event("geoclue:history")); } catch { /* no account sync */ }
+}
+// Both games' history at once, for syncing with an account: { geoclue: {...}, hindsight: {...} }
+export const loadAllHistory = () => ({ geoclue: loadHistory(), hindsight: loadHindsightHistory() });
+export function saveAllHistory(h) {
+  set("history", h.geoclue || {});
+  set("hindsight:history", h.hindsight || {});
+}
+
+// The signed-in player, as last confirmed by the server: { email, name, news } or null.
+// The real proof is a private cookie the server checks; this copy just lets pages draw instantly.
+export const loadAccount = () => get("account", null);
+export const saveAccount = (a) => set("account", a ? { email: a.email, name: a.name, news: !!a.news } : null);
 // Games finished before the calendar existed: the last saved game of each kind still counts.
 export function backfillHistory() {
   const g = loadProgress();

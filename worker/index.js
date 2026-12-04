@@ -4,8 +4,10 @@
 import { DurableObject } from "cloudflare:workers";
 import { CONFIG } from "../js/config.js";
 import { contact, inboxPage } from "./contact.js";
+import { accountsApi, playersPage } from "./accounts.js";
 
 export { ContactInbox } from "./contact.js";
+export { Accounts } from "./accounts.js";
 
 const SCORES = ["1", "2", "3", "4", "5", "X"];
 const MIN_PLAYERS = 5; // below this, percentages would say more about one person than about everyone
@@ -69,6 +71,8 @@ export default {
     if (url.pathname === "/api/hindsight") return hindsight(request, env, url);
     if (url.pathname === "/api/contact") return contact(request, env);
     if (url.pathname === "/inbox") return inboxPage(request, env);
+    if (url.pathname.startsWith("/api/auth/") || url.pathname === "/api/me" || url.pathname.startsWith("/api/me/")) return accountsApi(request, env);
+    if (url.pathname === "/players" || url.pathname === "/players.csv") return playersPage(request, env);
     if (url.pathname !== "/api/results") return env.ASSETS.fetch(request);
 
     const puzzle = Number(url.searchParams.get("puzzle"));

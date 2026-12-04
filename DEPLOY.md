@@ -180,6 +180,53 @@ The **Contact us** page (in the ☰ menu) saves each message on the site's own C
 
 **Turning it off:** in `js/config.js` change `CONTACT: true` to `CONTACT: false`. "Contact us" disappears from the menu and the site stops accepting new messages. Messages already saved stay in the inbox.
 
+### Player accounts (sign-in for Past games)
+
+Past games in the ☰ menu ask players to **Sign in with Google** before they replay an earlier day. Today's GeoClue and Hindsight never need an account. Each player's email, name, whether they want occasional emails, and the days they've played are kept on the site's own Cloudflare storage. Signing in never clears anything already saved on a player's phone, and their played days follow them to other devices.
+
+Until you finish step B below, nothing changes for players: Past games stay open to everyone.
+
+**A. Make a Google sign-in "client" (about 10 minutes, works on an iPhone, free)**
+
+1. Go to <https://console.cloud.google.com> and sign in with the Google account you want to own GeoClue's sign-in. Accept the terms if asked.
+2. At the top, tap the project picker (it may say **Select a project**), then **New project**. Name it `GeoClue` and tap **Create**. Make sure `GeoClue` is the selected project afterwards.
+3. Open the ☰ menu (top left) and go to **Google Auth Platform** (you can also search for it in the top search bar). Tap **Get started**.
+   - **App name:** `GeoClue`. **User support email:** your email. Tap **Next**.
+   - **Audience:** choose **External**. Tap **Next**.
+   - **Contact information:** your email. Tap **Next**, tick the agreement, tap **Continue**, then **Create**.
+4. Tap **Branding** in the left menu and fill in:
+   - **Application home page:** `https://geocluegame.com`
+   - **Application privacy policy link:** `https://geocluegame.com/privacy.html`
+   - **Application terms of service link:** `https://geocluegame.com/terms.html`
+   - **Authorized domains:** tap **Add domain** and type `geocluegame.com`
+   - Leave the **logo empty**. Adding a logo makes Google review the app first, which can take weeks.
+   - Tap **Save**.
+5. Tap **Audience** in the left menu. Under **Publishing status** it says **Testing**: tap **Publish app**, then **Confirm**. (In Testing, only people you list by hand can sign in.) GeoClue only asks for a player's name and email, so Google doesn't need to review it.
+6. Tap **Clients** in the left menu, then **Create client**.
+   - **Application type:** **Web application**. **Name:** `GeoClue website`.
+   - Under **Authorized JavaScript origins**, tap **Add URI** and type `https://geocluegame.com`
+   - Leave **Authorized redirect URIs** empty. Tap **Create**.
+7. Google shows your **Client ID**: a long value ending in `.apps.googleusercontent.com`. Copy it. (You can always find it again under **Clients**. The "client secret" isn't needed; ignore it.)
+
+**B. Turn it on**
+
+1. On GitHub, open `js/config.js`, tap the pencil, and paste your Client ID between the quotes on the `GOOGLE_CLIENT_ID: ""` line, so it looks like `GOOGLE_CLIENT_ID: "1234-abcd.apps.googleusercontent.com",`. Tap **Commit changes**. The site updates in a minute or two.
+2. Open geocluegame.com, tap ☰ → **Past games**, tap an earlier day, and sign in to check it works.
+
+**C. Your private player list**
+
+1. In Cloudflare → **Workers & Pages** → **geocluegame** → **Settings** → **Variables and Secrets**, tap **+ Add**. **Type:** Secret, **Variable name:** `PLAYERS_KEY`, **Value:** a long made-up key (20+ letters and numbers). Tap **Deploy**. (If you skip this, the Contact us key `INBOX_KEY` works here too.)
+2. Open `https://geocluegame.com/players?key=` followed by your key, and bookmark it or add it to your Home Screen.
+3. It shows how many players have signed up, new and active this week, and how many want emails, then every player with their email, name, country, join date, last visit and games played. **Download the list** gives a spreadsheet file (opens in Numbers, Excel or Google Sheets).
+4. **Only email people marked "wants emails"**, and include an unsubscribe link (US law, CAN-SPAM, requires one in marketing email). When someone asks to be removed or deleted, tap **Delete** next to them.
+5. Keep the address private: anyone with it can see the emails. If it leaks, change `PLAYERS_KEY` and make a new bookmark.
+
+**Players can delete their own account** from ☰ → Past games → **Delete account**. That removes them from your list straight away.
+
+**Turning it off:** in `js/config.js` change `SIGN_IN_FOR_PAST_GAMES: true` to `false`. Past games open to everyone again and nobody is asked to sign in. Accounts already made stay in your list.
+
+**Privacy policy and terms** are at geocluegame.com/privacy.html and /terms.html, linked from the bottom of every page and from the sign-in box. If you change what the site collects, update them too.
+
 ### Rolling back a bad change
 
 In Cloudflare → **Workers & Pages** → **geocluegame** → **Deployments**, find the last good deployment, open its **⋯** menu and choose **Rollback**. The site switches back within a minute. The next change merged on GitHub publishes again as normal.
@@ -190,6 +237,7 @@ The game as it was on October 14, 2026, before the live map, is saved on GitHub 
 
 1. **Turn off just the live map.** On GitHub, open `js/config.js`, tap the pencil, change `LIVE_MAP: true` to `LIVE_MAP: false` and tap **Commit changes**. The site updates in a minute or two. Change it back to `true` to bring the map back.
    The same goes for the **Contact us** page: change `CONTACT: true` to `CONTACT: false`.
+   The same goes for **sign-in for Past games**: change `SIGN_IN_FOR_PAST_GAMES: true` to `SIGN_IN_FOR_PAST_GAMES: false`.
    The same goes for **How everyone did today** on the results screen: change `EVERYONE_STATS: true` to `EVERYONE_STATS: false`.
    The same goes for the **November 2026 refresh** (new look and animations on every page): change `NEW_LOOK: true` to `NEW_LOOK: false` to get the previous look back.
 2. **Undo one merged change.** Open that pull request on GitHub (for example "Add a live terrain map…") and tap **Revert**. GitHub makes a new pull request that undoes it. Merge that one.

@@ -25,6 +25,15 @@ export const CONFIG = {
   // streaks, stats or "How everyone did". Set to false to hide it.
   ARCHIVE: true,
 
+  // Past games need a free account: players tap "Sign in with Google" once. Today's games never need one.
+  // Players' emails are listed at geocluegame.com/players?key=YOUR_KEY (see DEPLOY.md, "Player accounts").
+  // Set to false to let everyone play Past games without signing in (accounts already made are kept).
+  SIGN_IN_FOR_PAST_GAMES: true,
+
+  // The "Client ID" from Google Cloud (it ends in .apps.googleusercontent.com; DEPLOY.md shows how to get one).
+  // It isn't secret. While it's "", nobody is asked to sign in, so Past games stay open to everyone.
+  GOOGLE_CLIENT_ID: "",
+
   // The live map under the clues. Set to false to hide it and play without a map.
   LIVE_MAP: true,
 

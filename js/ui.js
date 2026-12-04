@@ -7,6 +7,7 @@ import * as track from "./track.js";
 import { loadShapes, createMap } from "./map.js";
 import { fetchEveryone, everyoneHTML } from "./everyone.js";
 import "./nav.js";
+import * as account from "./account.js";
 import {
   todayKey, replayKey, puzzleNumber, puzzleFor, startGame, applyGuess, scoreGuess, cluesShown,
   recordResult, displayStreak, shareText, msUntilMidnight,
@@ -53,7 +54,7 @@ async function init() {
     $("map-switch").addEventListener("click", () => showMap(!store.loadMapOn()));
     showMap(store.loadMapOn());
   }
-  if (!store.hasSeenHelp()) openDialog("help");
+  if (!store.hasSeenHelp() && !$("game").hidden) openDialog("help");
   setInterval(tick, 1000);
 }
 
@@ -80,6 +81,16 @@ function loadDay() {
   $("meta").innerHTML = day.number >= 1
     ? `GeoClue #${day.number}<br>${prettyDate(key)}`
     : prettyDate(key);
+
+  if (replay && account.needed() && !account.current()) {
+    game = null;
+    $("game").hidden = true;
+    $("past-note").hidden = true;
+    account.signInBox($("notice"), { title: `Sign in to play GeoClue #${day.number}`, onSignedIn: () => location.reload() });
+    $("notice").insertAdjacentHTML("beforeend", `<p class="signin-today"><a href="./">Or play today's GeoClue, no account needed</a></p>`);
+    $("notice").hidden = false;
+    return;
+  }
 
   if (day.status !== "ok") {
     game = null;
