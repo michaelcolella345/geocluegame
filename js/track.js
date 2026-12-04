@@ -45,3 +45,6 @@ export const hindsightFinished = (number, points) => send(`Hindsight ${number}: 
 // game is "GeoClue" or "Hindsight"; number is the replayed day's puzzle number.
 export const archiveStarted = (game, number) => send(`Archive: ${game} ${number} started`);
 export const archiveFinished = (game, number) => send(`Archive: ${game} ${number} finished`);
+
+// Someone sent a message from the Contact us page (the message itself is never sent here).
+export const contactSent = () => send("Contact: sent");

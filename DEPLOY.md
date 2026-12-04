@@ -157,6 +157,31 @@ If you have Node.js on your computer, run `node tools/validate.js` before upload
 
 Run the game on your computer (see the README) and open `http://localhost:8000/?date=2026-11-20`. The `?date=` trick only works on your own computer, never on the live site.
 
+### Getting "Contact us" messages by email
+
+The **Contact us** page (in the ☰ menu) emails each message to you. Cloudflare sends it from `contact@geocluegame.com`. If the player left their email address, just hit **Reply** in your email app to answer them. Messages are not kept anywhere on the site.
+
+**One-time setup (about 10 minutes, works on an iPhone).** Until it's done, the form tells players it isn't switched on yet.
+
+Your geocluegame.com email runs on **Zoho**, so use Cloudflare's **Email Sending**, not **Email Routing**. Email Routing would need you to delete Zoho's MX records, which would stop your Zoho email working. Never delete the `mx.zoho.com` records.
+
+1. Go to <https://dash.cloudflare.com> and sign in. Go to **Compute** → **Email Service** → **Email Sending**.
+2. Tap **Onboard Domain** and pick **geocluegame.com**, then **Done**. This only adds records on a `cf-bounce` subdomain, plus a `_dmarc` record. It doesn't touch Zoho or the website.
+3. Soften that new `_dmarc` record so it can never block your own Zoho emails: go to your **geocluegame.com** domain → **DNS** → **Records**, tap the TXT record named `_dmarc`, change its content to `v=DMARC1; p=none;` and save.
+4. Go to **Compute** → **Email Service** → **Email Routing** → **Destination addresses**. Add the email address where you want messages to arrive (your GeoClue Zoho address). You don't need to turn Email Routing on for this, and if it offers to onboard the domain, skip that.
+5. Open that inbox in Zoho. You'll have an email from Cloudflare. Tap **Verify email address**.
+6. Back in Cloudflare, tap **Workers & Pages**, then the **geocluegame** Worker, then **Settings**, then **Variables and Secrets**, then **+ Add**.
+7. Set **Type** to **Secret**, **Variable name** to `CONTACT_TO` (exactly like that), and **Value** to that same email address. Tap **Deploy**.
+8. Test it: open geocluegame.com, tap ☰, then **Contact us**, and send yourself a message. It should arrive within a minute. Check spam the first time and mark it "Not spam".
+
+Want a separate address just for these, like `feedback@geocluegame.com`? Make it in **Zoho** (as an alias or a new mailbox), not in Cloudflare, then use it in steps 4 and 7.
+
+Your address lives only in Cloudflare, so it never appears in this public GitHub repo.
+
+**Spam protection:** each person can send 5 messages an hour, the whole site sends at most 300 a day, and a hidden trap field plus a 3-second minimum quietly drops most bots.
+
+**Turning it off:** in `js/config.js` change `CONTACT: true` to `CONTACT: false`. "Contact us" disappears from the menu and the site stops accepting messages.
+
 ### Rolling back a bad change
 
 In Cloudflare → **Workers & Pages** → **geocluegame** → **Deployments**, find the last good deployment, open its **⋯** menu and choose **Rollback**. The site switches back within a minute. The next change merged on GitHub publishes again as normal.
@@ -166,6 +191,7 @@ In Cloudflare → **Workers & Pages** → **geocluegame** → **Deployments**, f
 The game as it was on October 14, 2026, before the live map, is saved on GitHub as the branch **classic-2026-10-14**. Nothing ever changes it. From smallest step to biggest:
 
 1. **Turn off just the live map.** On GitHub, open `js/config.js`, tap the pencil, change `LIVE_MAP: true` to `LIVE_MAP: false` and tap **Commit changes**. The site updates in a minute or two. Change it back to `true` to bring the map back.
+   The same goes for the **Contact us** page: change `CONTACT: true` to `CONTACT: false`.
    The same goes for **How everyone did today** on the results screen: change `EVERYONE_STATS: true` to `EVERYONE_STATS: false`.
    The same goes for the **November 2026 refresh** (new look and animations on every page): change `NEW_LOOK: true` to `NEW_LOOK: false` to get the previous look back.
 2. **Undo one merged change.** Open that pull request on GitHub (for example "Add a live terrain map…") and tap **Revert**. GitHub makes a new pull request that undoes it. Merge that one.

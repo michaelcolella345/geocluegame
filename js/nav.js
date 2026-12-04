@@ -67,6 +67,13 @@ function setupGames() {
   for (const el of document.querySelectorAll("[data-hindsight]")) el.remove();
 }
 
+// ---------- Contact us ----------
+// CONTACT: false in config.js removes "Contact us" from the menu.
+function setupContact() {
+  if (CONFIG.CONTACT !== false) return;
+  for (const el of document.querySelectorAll("[data-contact]")) el.remove();
+}
+
 // ---------- New look ----------
 // NEW_LOOK: false in config.js switches off css/refresh.css and goes back to the previous look.
 function setupLook() {
@@ -79,3 +86,4 @@ setupLook();
 setupMenu();
 setupTheme();
 setupGames();
+setupContact();

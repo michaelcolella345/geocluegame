@@ -3,6 +3,9 @@
 // Cloudflare exactly as before. Each puzzle's tally lives in its own Durable Object.
 import { DurableObject } from "cloudflare:workers";
 import { CONFIG } from "../js/config.js";
+import { contact } from "./contact.js";
+
+export { ContactLimits } from "./contact.js";
 
 const SCORES = ["1", "2", "3", "4", "5", "X"];
 const MIN_PLAYERS = 5; // below this, percentages would say more about one person than about everyone
@@ -64,6 +67,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/hindsight") return hindsight(request, env, url);
+    if (url.pathname === "/api/contact") return contact(request, env);
     if (url.pathname !== "/api/results") return env.ASSETS.fetch(request);
 
     const puzzle = Number(url.searchParams.get("puzzle"));
