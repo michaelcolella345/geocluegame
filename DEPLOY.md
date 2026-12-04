@@ -157,6 +157,29 @@ If you have Node.js on your computer, run `node tools/validate.js` before upload
 
 Run the game on your computer (see the README) and open `http://localhost:8000/?date=2026-11-20`. The `?date=` trick only works on your own computer, never on the live site.
 
+### Reading "Contact us" messages
+
+The **Contact us** page (in the ☰ menu) saves each message on the site's own Cloudflare storage. Nothing is emailed or sent to another company. You read them on a private page that only opens with your own key.
+
+**One-time setup (about 3 minutes, works on an iPhone):**
+
+1. Make up a long key, like a password nobody needs to remember: 20 or more letters and numbers, no spaces (for example, let your iPhone's password suggestion make one, or use the one Claude gave you). Copy it.
+2. Go to <https://dash.cloudflare.com> and sign in.
+3. Tap **Workers & Pages**, then the **geocluegame** Worker.
+4. Tap **Settings**, then find **Variables and Secrets** and tap **+ Add**.
+5. Set **Type** to **Secret**, **Variable name** to `INBOX_KEY` (exactly like that, capitals and underscore), and paste your key into **Value**.
+6. Tap **Deploy** (or **Save and deploy**). It takes effect in under a minute.
+7. On your phone, open `https://geocluegame.com/inbox?key=` followed by your key, for example `https://geocluegame.com/inbox?key=PASTE-YOUR-KEY-HERE`.
+8. Tap the Share button and choose **Add to Home Screen** or **Add Bookmark**, so you can open it in one tap from now on.
+
+**Reading messages:** open that bookmark. Messages show newest first with the topic (Suggestion, Puzzle problem, Something's broken, Just saying hi), which game, the time in Central Time, and the sender's country. If they left an email, tap it to reply. Tap **Delete** to remove one you've dealt with (there's no undo).
+
+**Keep the address private.** Anyone with the full address can read and delete messages. If it ever leaks, change the `INBOX_KEY` secret in step 5 and make a new bookmark.
+
+**Spam protection:** each person can send 5 messages an hour, the whole site accepts at most 300 a day, and a hidden trap field plus a 3-second minimum quietly drops most bots. The site keeps the newest 2,000 messages.
+
+**Turning it off:** in `js/config.js` change `CONTACT: true` to `CONTACT: false`. "Contact us" disappears from the menu and the site stops accepting new messages. Messages already saved stay in the inbox.
+
 ### Rolling back a bad change
 
 In Cloudflare → **Workers & Pages** → **geocluegame** → **Deployments**, find the last good deployment, open its **⋯** menu and choose **Rollback**. The site switches back within a minute. The next change merged on GitHub publishes again as normal.
@@ -166,6 +189,7 @@ In Cloudflare → **Workers & Pages** → **geocluegame** → **Deployments**, f
 The game as it was on October 14, 2026, before the live map, is saved on GitHub as the branch **classic-2026-10-14**. Nothing ever changes it. From smallest step to biggest:
 
 1. **Turn off just the live map.** On GitHub, open `js/config.js`, tap the pencil, change `LIVE_MAP: true` to `LIVE_MAP: false` and tap **Commit changes**. The site updates in a minute or two. Change it back to `true` to bring the map back.
+   The same goes for the **Contact us** page: change `CONTACT: true` to `CONTACT: false`.
    The same goes for **How everyone did today** on the results screen: change `EVERYONE_STATS: true` to `EVERYONE_STATS: false`.
    The same goes for the **November 2026 refresh** (new look and animations on every page): change `NEW_LOOK: true` to `NEW_LOOK: false` to get the previous look back.
 2. **Undo one merged change.** Open that pull request on GitHub (for example "Add a live terrain map…") and tap **Revert**. GitHub makes a new pull request that undoes it. Merge that one.

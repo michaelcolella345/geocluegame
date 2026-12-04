@@ -46,6 +46,11 @@ export const CONFIG = {
   // "Players who got this right" after each Hindsight matchup. Set to false to hide it.
   HINDSIGHT_STATS: true,
 
+  // "Contact us" in the ☰ menu: a form for suggestions, puzzle problems and bug reports (contact.html).
+  // Messages are read at geocluegame.com/inbox?key=YOUR_KEY (see DEPLOY.md). Set to false to hide it
+  // and stop accepting messages.
+  CONTACT: true,
+
   // Christmas decorations on every page (a Santa hat on the first letter of the title, falling snow, a string
   // of lights across the top and tinsel under the header), shown from HOLIDAY_FROM to HOLIDAY_TO
   // (month-day, in each player's own time zone). Add ?holiday=1 to any page address to preview them.

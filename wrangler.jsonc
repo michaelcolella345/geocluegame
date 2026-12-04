@@ -7,13 +7,20 @@
     "directory": "./",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": ["/api/*", "/inbox"]
   },
   // One tally per puzzle. Cloudflare creates the storage on the first deploy; nothing to set up.
   "durable_objects": {
-    "bindings": [{ "name": "TALLY", "class_name": "PuzzleTally" }]
+    "bindings": [
+      { "name": "TALLY", "class_name": "PuzzleTally" },
+      // "Contact us" messages (worker/contact.js). Also created automatically on the first deploy.
+      { "name": "INBOX", "class_name": "ContactInbox" }
+    ]
   },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PuzzleTally"] }],
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["PuzzleTally"] },
+    { "tag": "v2", "new_sqlite_classes": ["ContactInbox"] }
+  ],
   // Pull request preview builds need this block, even empty. The site has no settings that differ in previews.
   "previews": {}
 }

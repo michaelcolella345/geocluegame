@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us · GeoClue</title>
+  <meta name="description" content="Send GeoClue a suggestion, report a puzzle problem, or just say hi.">
+  <script>try{var t=JSON.parse(localStorage.getItem("geoclue:v1:theme"));if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <meta name="theme-color" content="#e8f0ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c1a24" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="canonical" href="https://geocluegame.com/contact">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/refresh.css" id="refresh-css">
+  <script type="module" src="js/contact.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <h1><a class="home" href="./">Geo<span>Clue</span></a></h1>
+      <div class="top-right">
+        <div class="icons">
+          <button type="button" class="icon theme-btn" id="theme-btn" aria-label="Switch light or dark mode">
+            <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"/></svg>
+          </button>
+          <button type="button" class="icon" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <nav class="menu" id="menu" aria-label="Site menu" hidden>
+          <ul>
+            <li><a href="./">Today's GeoClue</a></li>
+            <li data-hindsight><a href="hindsight.html">Today's Hindsight</a></li>
+            <li><a href="games.html">More games</a></li>
+            <li data-contact><a href="contact.html" aria-current="page">Contact us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="card contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Contact us</h2>
+        <p class="contact-lede">Got an idea for GeoClue or Hindsight, spotted a clue that's wrong, or found a bug? Tell us here. Every message gets read.</p>
+
+        <form id="contact-form" novalidate>
+          <fieldset class="contact-kind">
+            <legend>What's it about?</legend>
+            <label><input type="radio" name="kind" value="idea" checked><span>Suggestion</span></label>
+            <label><input type="radio" name="kind" value="puzzle"><span>Puzzle problem</span></label>
+            <label><input type="radio" name="kind" value="bug"><span>Something's broken</span></label>
+            <label><input type="radio" name="kind" value="hello"><span>Just saying hi</span></label>
+          </fieldset>
+
+          <label class="contact-field" data-hindsight>
+            <span>Which game?</span>
+            <select name="game" id="contact-game">
+              <option value="geoclue">GeoClue</option>
+              <option value="hindsight">Hindsight</option>
+              <option value="both">Both</option>
+            </select>
+          </label>
+
+          <label class="contact-field">
+            <span>Your message</span>
+            <textarea name="message" id="contact-message" rows="6" maxlength="2000" required></textarea>
+            <small class="contact-count" id="contact-count" aria-live="polite"></small>
+          </label>
+
+          <label class="contact-field">
+            <span>Your email <em>(optional, only if you'd like a reply)</em></span>
+            <input type="email" name="email" id="contact-email" maxlength="200" autocomplete="email" inputmode="email">
+          </label>
+
+          <!-- Spam trap: hidden from people, but bots fill it in. -->
+          <label class="contact-trap" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+
+          <p class="contact-msg" id="contact-msg" role="alert"></p>
+          <button type="submit" id="contact-send">Send</button>
+        </form>
+
+        <div class="contact-done" id="contact-done" hidden tabindex="-1">
+          <h3>Thanks, message sent!</h3>
+          <p>We read every one. <a href="./">Back to today's GeoClue</a></p>
+        </div>
+
+        <p class="contact-off" id="contact-off" hidden>The contact form is closed right now. Please check back soon.</p>
+      </section>
+    </main>
+
+    <footer>We never share your email, and only use it to reply to you.</footer>
+  </div>
+</body>
+</html>
