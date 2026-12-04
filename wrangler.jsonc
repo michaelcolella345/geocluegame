@@ -14,12 +14,15 @@
     "bindings": [
       { "name": "TALLY", "class_name": "PuzzleTally" },
       // Counts "Contact us" messages to stop spam (worker/contact.js). Also created automatically.
-      { "name": "CONTACT_LIMITS", "class_name": "ContactLimits" }
+      { "name": "CONTACT_LIMITS", "class_name": "ContactLimits" },
+      // Player accounts for Past games (worker/accounts.js). Also created automatically on the first deploy.
+      { "name": "ACCOUNTS", "class_name": "Accounts" }
     ]
   },
   "migrations": [
     { "tag": "v1", "new_sqlite_classes": ["PuzzleTally"] },
-    { "tag": "v2", "new_sqlite_classes": ["ContactLimits"] }
+    { "tag": "v2", "new_sqlite_classes": ["ContactLimits"] },
+    { "tag": "v3", "new_sqlite_classes": ["Accounts"] }
   ],
   // Lets the "Contact us" form email each message to you (worker/contact.js). The address it goes to is
   // the CONTACT_TO secret in the Cloudflare dashboard, so it isn't written in this public repo.

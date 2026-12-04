@@ -244,6 +244,35 @@ a.button.play-hs svg { width: 17px; height: 17px; }
 .cal-key { display: flex; align-items: center; gap: 6px; margin: 0; font-size: .78rem; color: var(--muted); }
 .cal-key i { width: 12px; height: 12px; border-radius: 3px; background: var(--win); }
 @media (prefers-reduced-motion: reduce) { .archive-btn svg { transition: none; } }
+/* Sign-in for Past games (js/account.js) */
+.cal-key .cal-lock, .cal-back, .acct-actions button { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.cal-key .cal-lock { margin-left: auto; font-size: .78rem; }
+.menu button.cal-day { width: 100%; font: inherit; font-weight: 600; cursor: pointer; }
+.menu button.cal-day.played { background: var(--win); border-color: var(--win); color: var(--on-accent); }
+.cal-back { justify-self: start; font-size: .85rem; }
+.cal-signin { display: grid; gap: 10px; }
+.cal-account { border-top: 1px solid var(--line); padding-top: 8px; }
+.cal-account:empty { display: none; }
+.signin { display: grid; gap: 10px; justify-items: center; text-align: center; }
+.signin-title { margin: 0; font-family: var(--display); font-weight: 800; font-size: 1.25rem; line-height: 1.15; color: var(--ink); text-wrap: balance; }
+.notice .signin-title { font-size: 1.7rem; color: var(--ink); }
+.signin-text { margin: 0; font-size: .9rem; color: var(--muted); text-wrap: pretty; }
+.signin-google { min-height: 44px; display: grid; place-items: center; }
+.signin-loading { font-size: .85rem; color: var(--muted); }
+.signin-news { display: flex; gap: 8px; align-items: flex-start; text-align: left; font-size: .82rem; color: var(--ink); cursor: pointer; }
+.signin-news input { margin: 2px 0 0; width: 16px; height: 16px; accent-color: var(--accent); flex: none; }
+.signin-msg { margin: 0; font-size: .85rem; color: var(--hot); }
+.signin-msg:empty { display: none; }
+.signin-fine { margin: 0; font-size: .75rem; color: var(--muted); }
+.signin-fine a, .signin-today a, .menu .signin-fine a { display: inline; padding: 0; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.menu .signin-fine a:hover { background: none; }
+.signin-today { font-size: .9rem; }
+.acct { display: grid; gap: 8px; }
+.acct-who { margin: 0; font-size: .82rem; color: var(--muted); overflow-wrap: anywhere; }
+.acct-who b { color: var(--ink); }
+.acct-actions { display: flex; gap: 16px; margin: 0; font-size: .82rem; }
+.acct-actions button[data-act="delete"] { color: var(--muted); }
+
 
 /* A replayed past game: the note under the header */
 .past-note { margin: 0; padding: 10px 14px; border-radius: 10px; background: var(--card); border: 1px dashed var(--line); font-size: .9rem; color: var(--muted); }
@@ -364,3 +393,15 @@ h1 a.home { color: inherit; text-decoration: none; }
 .contact-done:focus { outline: none; }
 .contact a { color: var(--accent); }
 .contact-count:empty, .contact-msg:empty { display: none; }
+
+/* Privacy policy and terms (privacy.html, terms.html) */
+.legal { display: grid; gap: 12px; }
+.legal h2 { font-family: var(--display); font-weight: 800; font-size: 1.8rem; line-height: 1.1; margin: 0; }
+.legal h3 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; margin: 10px 0 0; }
+.legal p, .legal ul { margin: 0; }
+.legal ul { padding-left: 1.2em; display: grid; gap: 6px; }
+.legal a { color: var(--accent); }
+.legal code { font-size: .9em; }
+.legal-date { color: var(--muted); font-size: .85rem; }
+footer a { color: inherit; }
+.legal-links { display: inline-block; margin-left: 4px; }

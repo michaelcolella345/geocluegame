@@ -5,6 +5,7 @@ import { CONFIG } from "./config.js";
 import * as store from "./storage.js";
 import * as track from "./track.js";
 import "./nav.js";
+import * as account from "./account.js";
 import { todayKey, replayKey, daysBetween, msUntilMidnight } from "./game.js";
 
 const $ = (id) => document.getElementById(id);
@@ -60,7 +61,7 @@ async function init() {
   }
   bindEvents();
   loadDay();
-  if (!store.hasSeenHindsightHelp()) openDialog("help");
+  if (!store.hasSeenHindsightHelp() && !$("game").hidden) openDialog("help");
   setInterval(tick, 1000);
 }
 
@@ -81,6 +82,14 @@ function loadDay() {
   $("meta").innerHTML = number >= 1 ? `Hindsight #${number}<br>${prettyDate(key)}` : prettyDate(key);
   field = null;
 
+  if (replay && account.needed() && !account.current()) {
+    $("game").hidden = true;
+    $("past-note").hidden = true;
+    account.signInBox($("notice"), { title: `Sign in to play Hindsight #${number}`, onSignedIn: () => location.reload() });
+    $("notice").insertAdjacentHTML("beforeend", `<p class="signin-today"><a href="hindsight.html">Or play today's Hindsight, no account needed</a></p>`);
+    $("notice").hidden = false;
+    return;
+  }
   if (number < 1) { showNotice("Hindsight starts soon", `The first matchups arrive on ${prettyDate(CONFIG.HINDSIGHT_LAUNCH_DATE)}.`, `<a class="button" href="./">Play today's GeoClue</a>`); return; }
   if (!day.rounds || day.rounds.length !== ROUNDS) { showNotice("Back tomorrow!", "There are no matchups for today. New ones arrive at midnight.", `<a class="button" href="./">Play today's GeoClue</a>`); return; }
 
